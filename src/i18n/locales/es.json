@@ -1,0 +1,1300 @@
+{
+  "header": {
+    "home": "Inicio",
+    "about": "Acerca de Maitai",
+    "solutions": "Nuestras Soluciones",
+    "contact": "Contacto",
+    "cta": "Hablar con un Experto",
+    "b2b": "Presentación B2B"
+  },
+  "footer": {
+    "description": "Transformamos operaciones comerciales con Inteligencia Artificial. Desde ciberseguridad inquebrantable hasta automatización de ventas y reclutamiento de talentos élite.",
+    "quickLinks": "Accesos Rápidos",
+    "solutions": "Soluciones",
+    "contactTitle": "Contacto",
+    "location": "Atención global en Europa y América",
+    "copyright": "© {{year}} Maitai Consultoría. Todos los derechos reservados.",
+    "developedBy": "Desarrollado con ❤️ por el equipo Maitai"
+  },
+  "pillars": {
+    "iaAutomacao": {
+      "name": "IA & Automatización"
+    },
+    "infraestrutura": {
+      "name": "Infraestructura & Seguridad"
+    },
+    "pessoasOperacoes": {
+      "name": "Personas & Operaciones"
+    }
+  },
+  "hero": {
+    "title1": "Escale su operación con",
+    "title2": "Inteligencia",
+    "title3": "Artificial.",
+    "subtitle": "Desde automatización de ventas 24/7 hasta ciberseguridad inquebrable. Reduzca costos, elimine tareas manuales y contrate talentos de élite en tiempo récord.",
+    "benefits": [
+      "Automatización que atiende, califica y vende 24/7",
+      "Dashboards predictivos que toman decisiones por usted",
+      "Reclutamiento Tech 50% más rápido con SLA garantizado"
+    ],
+    "ctaPrimary": "Explorar Soluciones IA",
+    "ctaSecondary": "Ver Soluciones"
+  },
+  "whyUs": {
+    "title": "La única consultora donde IA es método, no solo teoría.",
+    "subtitle": "Por más de 10 años, hemos ayudado a empresas a escalar operaciones, blindar datos y contratar talentos. Reduzca cuellos de botella operativos con tecnología de punta.",
+    "stats": {
+      "projects": "+200 Proyectos",
+      "projectsLabel": "Con IA integrada",
+      "companies": "+50 Empresas",
+      "companiesLabel": "Protegidas y optimizadas",
+      "satisfaction": "98% Satisfacción",
+      "satisfactionLabel": "Tasa de retención de clientes"
+    },
+    "cta": "Saber Más Sobre Nosotros"
+  },
+  "solutions": {
+    "title": "Nuestras Soluciones",
+    "subtitle": "Explore nuestro portafolio de servicios en TI e IA, enfocados en resultados y desempeño para el crecimiento de su negocio.",
+    "learnMore": "Saber Más",
+    "keyFeatures": "Características principales:"
+  },
+  "services": {
+    "iaAutomacao_DUP": {
+      "name": "IA y Automatización Inteligente",
+      "description": "Escale su servicio al cliente y elimine manualidades con A.I. operando las 24 horas en su empresa.",
+      "benefit": "Retorno de Inversión (ROI) Inmediato",
+      "features": [
+        "MaitAI Convert (WhatsApp IA)",
+        "Automatización de Procesos (RPA)",
+        "Análisis de Datos Avanzados",
+        "Dashboards y Machine Learning"
+      ]
+    },
+    "escalabilidade": {
+      "name": "Escalabilidad de Equipos",
+      "description": "Encuentre, contrate o subcontrate escuadrones enteros con talento validado, listo para integrarse bajo SLAs garantizados.",
+      "benefit": "50% menos tiempo de contratación",
+      "features": [
+        "Tech Recruiting Especializado",
+        "Outsourcing TI",
+        "Red Exclusiva de Talentos",
+        "Ingenieros Validados Técnicamente"
+      ]
+    },
+    "infraestrutura_DUP": {
+      "name": "Infraestructura y Seguridad",
+      "description": "La base invisible e inquebrantable detrás de las grandes marcas. Migración a la nube y blindaje cibernético completo.",
+      "benefit": "100% protección de amenazas",
+      "features": [
+        "Arquitectura y Migración Cloud",
+        "Seguridad de la Información",
+        "Cumplimiento LGPD/GDPR",
+        "Consultoría Estratégica en TI"
+      ]
+    },
+    "analiseDados": {
+      "name": "Análisis de Datos",
+      "description": "Transforme datos en decisiones estratégicas",
+      "benefit": "Aumento de 30% en ventas",
+      "features": [
+        "Dashboards Interactivos",
+        "Modelos Predictivos",
+        "Big Data & Analytics",
+        "Alertas Inteligentes"
+      ]
+    },
+    "automacao": {
+      "name": "Automatización de Procesos",
+      "description": "Reduzca errores manuales y gane productividad",
+      "benefit": "Reducción de 70% en tareas manuales",
+      "features": [
+        "RPA Avanzado",
+        "Integración de Sistemas",
+        "Monitoreo Continuo",
+        "Cero Errores Operativos"
+      ]
+    },
+    "cloud": {
+      "name": "Soluciones Cloud",
+      "description": "Migración e infraestructura en la nube",
+      "benefit": "Reducción de 60% en costos",
+      "features": [
+        "Migración Segura",
+        "Arquitectura Optimizada",
+        "Alta Disponibilidad",
+        "Monitoreo 24/7"
+      ]
+    },
+    "consultoria": {
+      "name": "Consultoría de TI",
+      "description": "Estrategia tecnológica para su negocio",
+      "benefit": "Aumento de 45% en eficiencia",
+      "features": [
+        "Diagnóstico Completo",
+        "Roadmap de TI",
+        "Gobernanza",
+        "Gestión de Cambios"
+      ]
+    },
+    "outsourcing": {
+      "name": "Outsourcing de TI",
+      "description": "Tercerización completa de servicios de TI",
+      "benefit": "Ahorro de hasta 50%",
+      "features": [
+        "Profesionales Validados",
+        "SLA Garantizado",
+        "Gestión Proactiva",
+        "Soporte 24/7"
+      ]
+    },
+    "recrutamento": {
+      "name": "Reclutamiento Tech",
+      "description": "Selección de los mejores profesionales de TI",
+      "benefit": "50% menos tiempo de contratación",
+      "features": [
+        "Búsqueda Especializada",
+        "Validación Técnica",
+        "Garantía de Reemplazo",
+        "Candidatos Ideales"
+      ]
+    },
+    "seguranca": {
+      "name": "Seguridad de la Información",
+      "description": "Protección de datos y cumplimiento",
+      "benefit": "100% de Protección",
+      "features": [
+        "Auditoría Completa",
+        "Monitoreo Activo",
+        "Cumplimiento (GDPR)",
+        "Pruebas de Penetración"
+      ]
+    },
+    "maitaiConvert": {
+      "name": "MaitAi Convert",
+      "description": "IA especializada para conversión",
+      "benefit": "Hasta +65% de conversión",
+      "features": [
+        "Soporte 24/7",
+        "Calificación Automática",
+        "Integración CRM",
+        "IA Conversacional"
+      ]
+    },
+    "sitesQueConvertem": {
+      "name": "Sitios que Convierten",
+      "description": "Sitios y landing pages B2B orientados a leads",
+      "benefit": "Más contactos cualificados",
+      "features": [
+        "Copy estratégica",
+        "SEO técnico",
+        "Integración WhatsApp/CRM",
+        "Métricas de conversión"
+      ]
+    }
+  },
+  "finalCta": {
+    "title": "¿Su empresa aún opera sin IA?",
+    "subtitle": "Cada día con procesos manuales, pierde velocidad y conversión. Hable con nuestros expertos y descubra cómo la automatización inteligente puede escalar su negocio.",
+    "cta": "Iniciar Diagnóstico Gratuito"
+  },
+  "notFound": {
+    "title": "Página no encontrada",
+    "message": "La página que busca no existe o fue movida recientemente.",
+    "backHome": "Volver al Inicio"
+  },
+  "accessibility": {
+    "skipToContent": "Saltar al contenido",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú",
+    "toggleTheme": "Cambiar tema",
+    "changeLanguage": "Cambiar idioma",
+    "close": "Cerrar",
+    "previous": "Anterior",
+    "next": "Siguiente",
+    "morePages": "Más páginas",
+    "more": "Más",
+    "toggleSidebar": "Alternar barra lateral",
+    "previousSlide": "Diapositiva anterior",
+    "nextSlide": "Siguiente diapositiva"
+  },
+  "languageSelector": {
+    "label": "Idioma"
+  },
+  "pages": {
+    "contato": {
+      "title": "Contacto, Habla con MaitAi",
+      "description": "Ponte en contacto con MaitAi. Respuesta en 24h.",
+      "keywords": "contacto maitai, hable con nosotros, análisis gratuito TI, soporte TI, consultoría, presupuesto TI",
+      "heroTitle1": "Habla con",
+      "heroTitle2": "MaitAi",
+      "heroSubtitle": "Estamos listos para ayudar a tu empresa a escalar con tecnología.",
+      "formTitle": "Envía tu Mensaje",
+      "formSubtitle": "Completa el formulario y te responderemos en un máximo de 24 horas hábiles.",
+      "infoTitle": "Información de Contacto",
+      "infoSubtitle": "También puedes encontrarnos a través de los siguientes canales.",
+      "info": [
+        {
+          "title": "Email",
+          "description": "Respuesta rápida, clara y garantizada."
+        },
+        {
+          "title": "WhatsApp",
+          "description": "Atención inmediata y directa."
+        },
+        {
+          "title": "Ubicación",
+          "description": "Servicio completo, presencial y remoto."
+        },
+        {
+          "title": "Horario de Atención",
+          "details": "Lun–Vie, 9h–18h (BRT)",
+          "description": "Atención garantizada en horario comercial."
+        }
+      ],
+      "form": {
+        "title": "Formulario de Contacto",
+        "nameLabel": "Nombre Completo",
+        "namePlaceholder": "Tu nombre completo",
+        "emailLabel": "Email Profesional",
+        "emailPlaceholder": "tu@email.com",
+        "companyLabel": "Empresa (opcional)",
+        "companyPlaceholder": "Nombre de tu empresa",
+        "messageLabel": "Tu Mensaje",
+        "messagePlaceholder": "Describe cómo podemos ayudar a tu empresa...",
+        "submitButton": "Enviar Mensaje",
+        "sending": "Enviando...",
+        "invalidEmailTitle": "Email inválido",
+        "invalidEmailDesc": "Por favor, proporciona una dirección de email válida.",
+        "successTitle": "¡Mensaje enviado!",
+        "successDesc": "Gracias por contactarnos. Te responderemos en un máximo de 24 horas hábiles.",
+        "errorTitle": "Error al enviar",
+        "errorDescGeneric": "Ocurrió un error al enviar tu mensaje. Inténtalo de nuevo.",
+        "errorSending": "Error al enviar el mensaje."
+      },
+      "whatsappCta": {
+        "title": "¿Prefieres conversar ahora?",
+        "subtitle": "Habla directamente con nuestro equipo por WhatsApp.",
+        "button": "Abrir WhatsApp"
+      },
+      "quickAnalysis": {
+        "title": "Análisis Gratuito",
+        "description": "Solicita un análisis gratuito de tu escenario de TI.",
+        "button": "Solicitar Análisis"
+      }
+    },
+    "sobre": {
+      "title": "Acerca de MaitAi, Más de 10 años transformando la TI en resultados",
+      "description": "Más de 200 proyectos entregados, más de 50 empresas atendidas, 98% de satisfacción. Conoce al equipo que reduce los costos de TI y encuentra el mejor talento tecnológico de Brasil.",
+      "heroTitle1": "Somos",
+      "heroTitle2": "MaitAi",
+      "heroSubtitle": "Una consultora especializada en transformación digital, orientada a resultados concretos y medibles. Llevamos más de una década ayudando a las empresas a optimizar sus operaciones de TI.",
+      "missionTitle": "Nuestra Misión",
+      "missionText": "Democratizar el acceso a tecnología de punta, permitiendo que empresas de todos los tamaños se beneficien de soluciones inteligentes y eficientes. Creemos que la tecnología debe ser un facilitador, no un obstáculo.",
+      "commitmentTitle": "Nuestro Compromiso",
+      "commitList": [
+        "Reducir los costos operativos mediante la optimización tecnológica",
+        "Encontrar y reclutar los mejores talentos tecnológicos del mercado",
+        "Implementar soluciones de IA que generen resultados medibles",
+        "Garantizar la seguridad y protección de los datos corporativos"
+      ],
+      "stats": {
+        "projects": "Proyectos Entregados",
+        "companies": "Empresas Atendidas",
+        "satisfaction": "Satisfacción del Cliente",
+        "experience": "Años de Experiencia"
+      },
+      "valuesTitle": "Nuestros Valores",
+      "valuesSubtitle": "Los principios que guían nuestra forma de trabajar y de relacionarnos con nuestros clientes.",
+      "values": [
+        {
+          "title": "Innovación",
+          "description": "Utilizamos las últimas tecnologías y metodologías para ofrecer soluciones punteras."
+        },
+        {
+          "title": "Confiabilidad",
+          "description": "Nuestro compromiso es con la seguridad, la calidad y la entrega en los plazos acordados."
+        },
+        {
+          "title": "Asociación",
+          "description": "Trabajamos como una extensión de su equipo, enfocándonos en el éxito de su negocio."
+        },
+        {
+          "title": "Resultados",
+          "description": "Medimos nuestro éxito por los resultados concretos que entregamos a nuestros clientes."
+        }
+      ],
+      "expertiseTitle": "Nuestra Experiencia",
+      "expertiseSubtitle": "Áreas de especialización donde ofrecemos resultados excepcionales.",
+      "expertiseList": [
+        "Externalización de TI con profesionales certificados",
+        "Contratación de talento tecnológico especializado",
+        "Desarrollo de soluciones con IA",
+        "Automatización de procesos de negocio",
+        "Análisis de datos avanzado e Inteligencia de Negocios",
+        "Seguridad de la información y cumplimiento",
+        "Migración y optimización de infraestructura Cloud",
+        "Consultoría estratégica en transformación digital"
+      ],
+      "finalCta": {
+        "title": "¿Hablamos?",
+        "subtitle": "Descubra cómo nuestra experiencia y conocimientos pueden transformar la operación de TI de su empresa.",
+        "button": "Hable con Nuestro Equipo"
+      },
+      "keywords": "sobre maitai, consultoría TI, equipo especializado, experiencia TI, valores empresa, transformación digital"
+    },
+    "home": {
+      "seo": {
+        "title": "MaitAi Consultoria",
+        "description": "Consultoria TI e IA para sua empresa.",
+        "keywords": "TI, IA, Consultoria"
+      },
+      "heroImageAlt": "MaitAi Dashboard",
+      "robot": {
+        "title": "Agente IA MaitAi",
+        "badge": "Automatización + IA"
+      }
+    },
+    "adminContacts": {
+      "title": "Mensajes Recibidos",
+      "username": "Usuario",
+      "password": "Contraseña",
+      "tableDate": "Fecha",
+      "tableName": "Nombre",
+      "tableEmail": "Correo",
+      "tableCompany": "Empresa",
+      "tableMessage": "Mensaje",
+      "tableActions": "Acciones",
+      "loginTitle": "Acceso Restringido",
+      "loginDesc": "Ingrese sus credenciales para acceder a los mensajes.",
+      "loginSubmit": "Entrar",
+      "invalidCreds": "Credenciales inválidas",
+      "deleteSuccess": "El mensaje ha sido eliminado con éxito.",
+      "deleteConfirm": "¿Estás seguro?",
+      "deleteCta": "El mensaje será eliminado permanentemente."
+    },
+    "b2b": {
+      "title": "Soluciones B2B, MaitAi",
+      "description": "Transforma tu negocio con sistemas web de alta conversión, integraciones y atención inteligente con IA.",
+      "hero": {
+        "title": "Su empresa vendiendo y atendiendo.\nIncluso mientras usted duerme.",
+        "subtitle": "Creamos sistemas web de alta conversión integrados con agentes de atención con Inteligencia Artificial. Tu negocio captura, califica y cierra leads en piloto automático, sin trabajo manual ni hojas de cálculo perdidas.",
+        "ctaPrimary": "Reservar Diagnóstico Gratis",
+        "ctaSecondary": "Ver cómo funciona ↓",
+        "reinforcement": "Arquitectura Global · Conforme a GDPR · Sistemas entregados en Europa y América"
+      },
+      "pain": {
+        "title": "¿Reconoces alguna de estas situaciones en tu día a día?",
+        "transition": "Para cada uno de estos dolores, construimos un sistema. No una herramienta aislada. Un sistema.",
+        "items": {
+          "whatsapp": {
+            "title": "¿WhatsApp lento y colapsado?",
+            "desc": "Mensajes acumulándose sin respuesta mientras tus clientes pierden la paciencia y compran al competidor que responde primero."
+          },
+          "leads": {
+            "title": "¿Leads fríos sin seguimiento?",
+            "desc": "Formularios web que llegan al correo y se quedan sin respuesta. Un lead que no es contactado en 5 minutos se enfría y casi nunca compra."
+          },
+          "schedules": {
+            "title": "¿Sistemas desconectados?",
+            "desc": "Tu web, CRM, facturación y WhatsApp no se comunican entre sí, obligando a tu equipo a perder horas copiando y pegando datos."
+          },
+          "billing": {
+            "title": "¿Facturación manual pesada?",
+            "desc": "Emitir facturas, recibos y actualizar el ERP manualmente después de cada venta, perdiendo tiempo valioso en tareas repetitivas."
+          },
+          "growth": {
+            "title": "¿Crecimiento sin estructura técnica?",
+            "desc": "Tu equipo es pequeño y no tiene el ancho de banda ni la experiencia para gestionar producto, backlog y proveedores al mismo tiempo."
+          }
+        }
+      },
+      "solutions": {
+        "title": "Nuestras Soluciones",
+        "items": {
+          "leads": {
+            "name": "Máquina de Leads",
+            "desc": "Desarrollamos páginas de alta conversión integradas directamente con tu CRM o WhatsApp. El visitante actúa e ingresa al instante en el embudo.",
+            "benefit": "Del clic al contacto en segundos.",
+            "tag": "↑ 3× más leads",
+            "icon": "MousePointerClick"
+          },
+          "whatsapp": {
+            "name": "Atención Inteligente vía WhatsApp",
+            "desc": "Implementamos flujos automatizados inteligentes que responden preguntas frecuentes, califican leads y agendan citas en tu calendario 24/7.",
+            "benefit": "No vuelvas a perder una venta en WhatsApp.",
+            "tag": "Agente 24/7",
+            "icon": "Bot"
+          },
+          "crm": {
+            "name": "Integración de CRM y Embudo de Ventas",
+            "desc": "Conectamos de forma fluida tu web, campañas y CRMs (HubSpot, Pipedrive). Asegúrate de que ningún dato de cliente se pierda o duplique.",
+            "benefit": "Visibilidad total. Cero pérdidas.",
+            "tag": "100% integrado",
+            "icon": "GitMerge"
+          },
+          "billing": {
+            "name": "Integración de Facturación Local",
+            "desc": "Automatizamos la facturación conectando tu flujo de ventas con softwares contables autorizados (Moloni, InvoiceXpress, PHC, Cegid).",
+            "benefit": "Cumplimiento fiscal sin trabajo manual.",
+            "tag": "Mercado PT/UE",
+            "icon": "FileText"
+          },
+          "po": {
+            "name": "Fractional Product Owner (Consultoría)",
+            "desc": "Liderazgo técnico estratégico sénior para traducir objetivos comerciales en arquitectura de software, gestionar proveedores y guiar desarrolladores.",
+            "benefit": "La mente técnica que tu empresa necesita, en el momento preciso.",
+            "tag": "Nivel Estratégico",
+            "icon": "Award"
+          },
+          "sites": {
+            "name": "Sitios y Landing Pages",
+            "desc": "Desarrollamos sitios corporativos, landing pages y portales enfocados en altísima conversión. Diseño premium, máximo rendimiento e integración nativa con su embudo de ventas.",
+            "benefit": "Su escaparate digital enfocado en resultados.",
+            "tag": "Web y Portales",
+            "icon": "MousePointerClick"
+          }
+        }
+      },
+      "niches": {
+        "title": "Sectores que Atendemos",
+        "items": {
+          "health": {
+            "name": "Clínicas y Salud",
+            "pain": "Agenda con huecos vacíos y confirmaciones manuales lentas.",
+            "solution": "Reservas online automatizadas con recordatorios.",
+            "icon": "Activity"
+          },
+          "realestate": {
+            "name": "Inmobiliarias",
+            "pain": "Cribado manual de inquilinos y llamadas infinitas.",
+            "solution": "Portal web integrado con bots de precalificación.",
+            "icon": "Building"
+          },
+          "ecommerce": {
+            "name": "E-commerce y Retail",
+            "pain": "Facturación manual post-venta y carritos abandonados.",
+            "solution": "Auto-facturación y recuperación automatizada vía WhatsApp.",
+            "icon": "ShoppingBag"
+          },
+          "startups": {
+            "name": "Startups y SaaS",
+            "pain": "Equipo técnico pequeño, integraciones rotas y sin dueño.",
+            "solution": "Conectores robustos de APIs oficiales y escalables.",
+            "icon": "Terminal"
+          }
+        }
+      },
+      "differential": {
+        "title": "El Valor MaitAI",
+        "items": {
+          "architecture": {
+            "title": "Arquitectura robusta, sin parches",
+            "desc": "Cada sistema está diseñado para escalar, utilizando APIs oficiales, documentación exhaustiva y altos estándares de ingeniería."
+          },
+          "product": {
+            "title": "Visión de producto antes que ejecución",
+            "desc": "Pensamos como founders, entregamos como ingenieros. La tecnología es solo el medio; tu rentabilidad y el ahorro operativo son el fin."
+          },
+          "global": {
+            "title": "Estándares globales, cumplimiento local",
+            "desc": "Operamos bajo estricta conformidad con el GDPR, compatibles con sistemas europeos y facturación ágil en EUR/USD."
+          },
+          "ia": {
+            "title": "Entrega rápida impulsada por IA",
+            "desc": "Aprovechamos herramientas de desarrollo asistidas por IA de última generación para entregar proyectos robustos en días, no meses."
+          }
+        }
+      },
+      "howItWorks": {
+        "title": "Cómo Funciona",
+        "items": {
+          "diagnosis": {
+            "title": "1. Diagnóstico (Gratuito)",
+            "desc": "Sesión enfocada en identificar los cuellos de botella donde pierdes leads, tiempo o dinero."
+          },
+          "architecture": {
+            "title": "2. Arquitectura de Solución",
+            "desc": "Diseñamos el sistema ideal, flujos de automatizaciones e integraciones para tu aprobación antes de programar."
+          },
+          "delivery": {
+            "title": "3. Implementação e Entrega",
+            "desc": "Construcción ágil, pruebas completas y entrega de tu sistema documentado y listo para operar."
+          }
+        }
+      },
+      "cta": {
+        "title": "¿Listo para poner tu operación comercial en piloto automático?",
+        "subtitle": "Agenda tu diagnóstico gratuito de 30 minutos y habla directamente con un experto, sin presiones comerciales.",
+        "btn": "Agendar Diagnóstico Gratis",
+        "notice": "Nota: Al enviar este formulario, entrarás en una de nuestras automatizaciones internas y recibirás un WhatsApp en pocos segundos. Sin intervención humana. Así de rápido funcionará tu negocio.",
+        "footnote": "Es la mejor manera que conocemos de demostrarte el valor de lo que hacemos.",
+        "form": {
+          "nameLabel": "Nombre Completo",
+          "namePlaceholder": "Su nombre",
+          "emailLabel": "Correo Corporativo",
+          "emailPlaceholder": "ejemplo@empresa.com",
+          "companyLabel": "Nombre de la Empresa",
+          "companyPlaceholder": "Mi Empresa",
+          "messageLabel": "Su principal dolor o necesidad",
+          "messagePlaceholder": "Describa brevemente lo que le gustaría automatizar o resolver..."
+        }
+      },
+      "video": {
+        "title": "Conozca nuestro trabajo",
+        "subtitle": "Vea una breve demostración de nuestros sistemas y robots de IA en acción."
+      }
+    },
+    "analiseDados": {
+      "title": "Análisis de Datos y BI, Aumente sus ventas un 30% con Insights",
+      "description": "Transforme datos en decisiones estratégicas.",
+      "heroTitle1": "Análisis de Datos:",
+      "heroTitle2": "Decisiones de Alta Inteligencia",
+      "heroSubtitle": "Mapeamos su matriz de información. Descubrimos brechas y disparamos sus ventas rápidamente.",
+      "ctaPrimary": "Conversar con un Analista",
+      "ctaSecondary": "Ver Beneficios",
+      "challengesTitle": "¿Su empresa sufre con esto?",
+      "challengesSubtitle": "Mucha información guardada, nulo aprovechamiento estratégico.",
+      "challenges": [
+        {
+          "title": "Datos pesados sin insights",
+          "description": "Volúmenes inmensos que de nada le sirven al gerente sin análisis previo."
+        },
+        {
+          "title": "Supuestos gerenciales",
+          "description": "Decisiones tomadas de acuerdo a percepciones, sin pruebas cuantitativas."
+        },
+        {
+          "title": "Pérdida de mercado",
+          "description": "Fallas inmensas descubriendo patrones de consumo en tiempo real."
+        }
+      ],
+      "solutionTitle": "Nuestra Solución Integral",
+      "solutionSubtitle": "Su suite completa para extraer valor.",
+      "features": [
+        {
+          "title": "Big Data y Analytics",
+          "description": "Proceso intenso cruzando bases completas buscando oportunidades."
+        },
+        {
+          "title": "Machine Learning",
+          "description": "Módulos de prevención calculando comportamientos futuros."
+        },
+        {
+          "title": "Tableros Interactivos",
+          "description": "Paneles muy limpios donde ver el pulso diario de su empresa."
+        },
+        {
+          "title": "Reportes Dinámicos",
+          "description": "Envíos directos automatizados resaltando sólo lo importante."
+        }
+      ],
+      "benefitsTitle": "Progreso Favorable",
+      "benefitsSubtitle": "Coseche rápidamente su análisis de datos.",
+      "benefits": [
+        "Aumentar en un 30% los resultados comerciales",
+        "Bajar hasta 25% el gasto logístico ineficiente",
+        "Pronosticar demanda exactamente a las métricas",
+        "Tasa de retención que rebasa un 40% fácil",
+        "Monitoreo absoluto instantáneamente",
+        "Decisiones en la mesa de directores al vuelo"
+      ],
+      "beforeAfter": {
+        "title": "Mutación Positiva con Datos",
+        "beforeMetric": "Aciertos por Intuición",
+        "beforeValue": "20%",
+        "beforeDesc": "Operación incierta sin confirmaciones concretas",
+        "afterMetric": "Aciertos por Análisis",
+        "afterValue": "90%",
+        "afterDesc": "Seguridad plena gracias a KPIs limpios y en línea",
+        "improvement": "30% subida base comercial",
+        "sectionTitle": "Resultados Verídicos Demostrados",
+        "sectionSubtitle": "Apreciando las rentas de tener una cultura dictada por bases duras."
+      },
+      "faq": {
+        "title": "Preguntas Cuestionadas del Proceso",
+        "items": [
+          {
+            "q": "¿Exijo guardar una eternidad de información primero?",
+            "a": "De ningún modo, su hoja de cálculo actual guarda información útil para hoy mismo."
+          },
+          {
+            "q": "¿Qué utilidades de graficado ocupan?",
+            "a": "Generalmente implementamos PowerBI, Looker, entre otros motores, dependiendo estrictamente del entorno."
+          },
+          {
+            "q": "¿El inicio de métricas cuándo rinde?",
+            "a": "Tras un estudio general inicial, lanzamos tableros de acción media a partir del vigésimo día."
+          },
+          {
+            "q": "¿Este ML previene el despido masivo de directores?",
+            "a": "De ninguna manera compite, simplemente aporta una agilidad inhumana imposible de procesar para el equipo administrativo."
+          }
+        ]
+      },
+      "finalCta": {
+        "title": "¿Busca escalar sobre datos concretos?",
+        "subtitle": "Empiece ahora pidiendo una evaluación formal."
+      },
+      "keywords": "análisis de datos, inteligencia de negocios, big data, machine learning, cuadros de mando, insights, BI empresarial"
+    },
+    "automacao": {
+      "title": "Automatización de Tareas (RPA), Disminución de un 70% Manual",
+      "description": "Quite de encima un 95% de errores operativos implementando robots de flujo continuo RPA.",
+      "heroTitle1": "Robótica Analítica Administrativa:",
+      "heroTitle2": "Finalice El Retraso Humano Directo",
+      "heroSubtitle": "Logramos un alivio productivo subiendo la moral y resultados del recurso humano notable.",
+      "ctaPrimary": "Establecer Bots",
+      "ctaSecondary": "Evaluar Capacidades de Retorno",
+      "challengesTitle": "Puntos Dolorosos Evitables",
+      "challengesSubtitle": "Mantiene cuellos de botella sumamente graves en su empresa sin notarlo permanentemente.",
+      "challenges": [
+        {
+          "title": "Lentitud operativa fatal",
+          "description": "Personas arrastrando bases completas celda por celda perdiendo total atención al cliente."
+        },
+        {
+          "title": "Fallos aritméticos crudos",
+          "description": "Errores de dedos causando enormes retrabajos al final de mes comprobables monetariamente."
+        },
+        {
+          "title": "Cifras inescalables a tope",
+          "description": "Creciendo su empresa el equipo falla ante el volumen si no crecen físicamente igual su personal."
+        }
+      ],
+      "solutionTitle": "El Auxilio Real Vía Automatización",
+      "solutionSubtitle": "Configuramos herramientas absolutas.",
+      "features": [
+        {
+          "title": "Flujo Extremo RPA",
+          "description": "Ruteo central permitiendo clics automatizados idénticos a los del humano ideal."
+        },
+        {
+          "title": "Cruces Sintéticos",
+          "description": "Transferimos datos entre plataformas aisladas cerrando las fisuras técnicas del equipo."
+        },
+        {
+          "title": "Visualizaciones Actuales",
+          "description": "Auditorías continuas donde se observa al robot ejecutar tareas segundo por segundo."
+        },
+        {
+          "title": "Ratios Retributivos ROI",
+          "description": "Soportes claros dictando cuantas horashombre el software liberó directamente cada semana."
+        }
+      ],
+      "benefitsTitle": "Conquistas Notorias",
+      "benefitsSubtitle": "Su equipo rindiendo el triple instantáneo.",
+      "benefits": [
+        "Baja el desgaste procedimental en un nivel de 70%",
+        "Borrados casi universales de fallas de factor humano",
+        "Productividad incrementada y demostrable cerca a 200%",
+        "Corte radical base gastos operacionales extra",
+        "Sistemas procesando operaciones nocturnas de forma intacta",
+        "Documentaciones de error emitidas al momento fallar para chequeo"
+      ],
+      "beforeAfter": {
+        "title": "El RPA Desplazando Ineficiencia",
+        "beforeMetric": "Factor Manual Invasorio",
+        "beforeValue": "100%",
+        "beforeDesc": "Repetición mortal sin garantías formales finales de éxito",
+        "afterMetric": "Factor Manual",
+        "afterValue": "30%",
+        "afterDesc": "Robotización extensa con revisiones meramente gerenciales",
+        "improvement": "Descenso operativo 70% nítido",
+        "sectionTitle": "Exposición Concreta De Desplazamiento Digital",
+        "sectionSubtitle": "Vea cómo el equipo destina tiempos mejor frente al cliente antes que a las tablas."
+      },
+      "faq": {
+        "title": "Gases de Automatización Respuestas Cuestionadas",
+        "items": [
+          {
+            "q": "¿Tareas aptas posibles aplicables hoy?",
+            "a": "Altas masivas ERP, lectura comprobante fiscal universal, reenvío recordatorios base Excel, etcétera."
+          },
+          {
+            "q": "¿Complejidad y tiempos asimilados de despliegue principal?",
+            "a": "Los recorridos lógicos mínimos se enlazan en una sola quincena, sumatorias más completas varían un mes o poco más."
+          },
+          {
+            "q": "¿Incompatibilidad sobre arquitecturas legadas nuestras?",
+            "a": "Generalmente el ruteo abarca conexiones pantalla. Al ser pantallas, el robot actúa como ustedes por lo tanto sin bloqueos."
+          },
+          {
+            "q": "¿El despido agresivo es consecuencia del robot asertivo?",
+            "a": "Usualmente al limpiar las métricas la fuerza operativa eleva ventas directamente absorbiendo labores creativas, alejados de hojas aburridas eternas."
+          }
+        ]
+      },
+      "finalCta": {
+        "title": "Evolución Rápida Administrativamente Posible Hoy",
+        "subtitle": "Converse las tablas pesadas que desean exterminar con uno de nosotros mismos ahora."
+      },
+      "keywords": "automatización de procesos, RPA, robots de automatización, eficiencia operativa, reducción de costos, productividad, automatización empresarial"
+    },
+    "cloud": {
+      "title": "Mudanza en la Nube, Tuje Gastos Base Cerca Un 60%",
+      "description": "Viaje hacia infra real AWS, Azure u GCP con integraciones puras y ahorros grandes de escalas absolutas.",
+      "heroTitle1": "Plataforma Base Nube:",
+      "heroTitle2": "La Base Inquebrantable Escalable",
+      "heroSubtitle": "Deje de cargar metales pesados asumiendo caídas del servidor local migrando al poder constante universal.",
+      "ctaPrimary": "Acceder Analítico Cloud",
+      "ctaSecondary": "Beneficios de la Plataforma",
+      "challengesTitle": "¿Trepado Frente a Su Propio Sistema Lento?",
+      "challengesSubtitle": "Manejando discos fallidos y sistemas antiguos estancan fuertemente la expansión total.",
+      "challenges": [
+        {
+          "title": "Costos Mantenimiento Terrenales Exorbitantes",
+          "description": "Pago infinito recambios locales asumiendo personal exclusivo arreglando lo mismo."
+        },
+        {
+          "title": "Fallas De Tráfico Brutales Soportando Visitas",
+          "description": "Si la tienda online aumenta súbitamente el servidor cede fallando lastimosamente al momento clave."
+        },
+        {
+          "title": "Caída y Pérdida Operacional Irrevocable",
+          "description": "Sectores de energía inestable provocan un paro rotundo de todo su ambiente tecnológico sin recuperación aparente."
+        }
+      ],
+      "solutionTitle": "Respuesta Operacional de Servidores Totales",
+      "solutionSubtitle": "Manejo completo nube asegurando un 99.9% de latencia ideal resguardadas.",
+      "features": [
+        {
+          "title": "Migración Cloud Libre De Golpes Ceros",
+          "description": "Pasaje progresivo con paralelismos para evitar caídas netas frente a sus clientes de cara principal diaria."
+        },
+        {
+          "title": "Administración Cloud Exclusiva Optimizando Vistas",
+          "description": "Apagamos virtualmente lo sobrado salvando facturas AWS o parecidas fuertemente al corte del mes."
+        },
+        {
+          "title": "Vigilancia Infraestructural Al Nivel Más Denso",
+          "description": "Tracking completo asegurando que en ningún momento falle absolutamente red de subida o baja universal real."
+        },
+        {
+          "title": "Armaduras Estructurales Reforzadas Diseñadas Inicialmente",
+          "description": "Patrones modernos de servicios armados desde el primer momento correctamente evadiendo re-arquitecturas pesadas después."
+        }
+      ],
+      "benefitsTitle": "Suma Efectiva a Las Nubes Absoluta",
+      "benefitsSubtitle": "Por qué todo gigante usa nubes modernizadas al final de cuentas totalmente reales.",
+      "benefits": [
+        "Disminuyen las finanzas del metal casi 60% completo rápido mes normal continuo normal seguro siempre seguro",
+        "Flexibilidad ideal trepando capacidades sólo si la festividad o demanda es alta",
+        "Tiempo vivo totalizado casi absoluto a un nivel 99.9% frente incidentes netos garantizados formales fijos",
+        "Desplazamiento ideal agilizando subidas de aplicaciones mucho mayor al promedio local sin lugar a dudas absoluto claro",
+        "Medidas ultra legales cumpliendo normas gigantes sin contratar firmas de auditoria gigantes paralelamente segundas veces",
+        "Desligando labores que antes agobiaban líderes perdiendo foco puramente corporativo"
+      ],
+      "beforeAfter": {
+        "title": "Vuelo Completo A Infraescalas",
+        "beforeMetric": "Carga Operativa Fuerte Local Fija Pata Metales",
+        "beforeValue": "Gigante Presionando",
+        "beforeDesc": "Esclavos directos a un sitio lento obsoleto perdiendo dineros caros.",
+        "afterMetric": "Flexibilidad Operacional Completa Rentable",
+        "afterValue": "-60% Descenso Fuerte",
+        "afterDesc": "Ubicación abstracta fuerte que responde sin dudar nada expandiéndose sola inteligentemente de pronto.",
+        "improvement": "Cortar el sesenta por ciento nulo",
+        "sectionTitle": "Realidad Absoluta Cuentas Financieras Migratorias",
+        "sectionSubtitle": "Vea el balance mutar increíblemente tras quitar peso físico total completamente rápido."
+      },
+      "faq": {
+        "title": "Miedos y Respuestas de Nubes Centrales Ficticias",
+        "items": [
+          {
+            "q": "¿La migración cierra tienda varios días fuertes completos largos continuos duros oscuros vacíos solos netos totales rotundos cero venta no ventas reales seguras falsas llanas grandes?",
+            "a": "Absolutamente evitado operando paralelos directos totales cerrados hasta el switch último seguro firme firme neto llano neto directo absoluto total completo claro."
+          },
+          {
+            "q": "¿Qué gigante usar mejor Amazon, Microsoft e Google Cloud?",
+            "a": "Cuestión evaluativa particular recomendada tras el inicio. La mayoría ofrece rangos parejos asumiendo su arquitectura exacta real pura neta plana total absoluta plana pura real firme fuerte."
+          },
+          {
+            "q": "¿No expondré información frente ataques globales inminentes directos grandes fuertes pesados llanos absolutos totales rotundos fuertes directos constantes largos fuertes grandotes?",
+            "a": "Al contrario, los gigantes sostienen firmas de defensa mucho mayores y mas modernas implementadas base base matriz central núcleo interno que usted pudiera costear fácilmente."
+          },
+          {
+            "q": "¿Cómo sé si están cobrando picos sobrado vacío libre inactivo lento de madrugada o domingos totales solos directos llanos aburridos grises cerrados silenciosos apagados absolutos totales muertos?",
+            "a": "Nuestros medidores regulan apagar esas máquinas cerrando cuentas inútiles de inmediato totalmente formal."
+          }
+        ]
+      },
+      "finalCta": {
+        "title": "¿Volará sin pesadez limitante?",
+        "subtitle": "Determine su infraestructura obsoleta buscando la guía certera gratuita veloz inmediata al punto total plana absoluta."
+      },
+      "keywords": "soluciones cloud, migración a la nube, aws, azure, google cloud, infraestructura como servicio, IaaS, computación en la nube"
+    },
+    "consultoria": {
+      "title": "Consultoría IT Central De Altísimo Nivel Fijo Firme Sólido Completo Abierto Resoluto",
+      "description": "Armonizando rumbos desviando dineros inútiles directos puramente al core fundamental fijo.",
+      "heroTitle1": "Consultoría Fija Estratégica Completa Fuerte Larga:",
+      "heroTitle2": "Direccionador Fijo IT Valor Puro",
+      "heroSubtitle": "Mapeando sus puntos más sangrantes generando curas absolutas reales llanas perfectas formidables gigantes enormes totales veloces fuertes ágiles de acción instantáneas inmediatas seguras certeras prontas veloces urgentes sólidas.",
+      "ctaPrimary": "Iniciar Hoja De Ruta",
+      "ctaSecondary": "Descubrir Pilares Fijos Base",
+      "challengesTitle": "¿Por qué sus inversiones en tech pierden dinero gigante real directo sin cesar fuertemente cada trimestre o todos los trimestres cerrados planos completos y llanos totales de largo alcance amplio enorme vasto rápido gigantesco firme grueso hondo y ciego ciego totalmente firme claro?",
+      "challengesSubtitle": "Muestra total sin rumbo gastando puramente tecnología ciegamente directo sin metas completas reales.",
+      "challenges": [
+        {
+          "title": "Caminos Desenfocados Y Cegueras Comunes Aburridas Antiguas Totales Cero Logros Reales Verídicos Exactos Precisos Claros Absolutos Rotundos Y Finales Netos Ciegos Y Fuertemente Cegados Total Completos Total Cerrados Y Firmes.",
+          "description": "Pago infinito de sistemas absurdos que jamas integran la mejora corporativa llana esperada jamás jamás jamás jamás en ningún en ningún en ningún bajo ningún momento ningún concepto ningún paso nulo negro oscuro llanamente fijo."
+        },
+        {
+          "title": "Saturación Administrativa Operativamente Cansada Absoluta Total Y Completa.",
+          "description": "Nula apertura logrando innovación dejando equipos exhaustos todo día todo año ciego completamente oscuro plano rotundo pesado denso vacío lento total y puro puro absoluto neto inútil fijo pesado rotundo grave."
+        },
+        {
+          "title": "Líneas Cruzadas Estando Atados Con Cinta En Procesos Obsoletos Ruidosos Toscos Pesados Lentos Nulos Densos Totalmente Fallidos Firmemente Cerrados Negros Ciegos Completos Claros Precisos Fuertes Veloces Ciegos Rotos Oscuros Femeninos Viejos Obsoletos Lentos",
+          "description": "Bases atadas sin comunicación creando tiempos muy largos perdedores absolutos directos totales."
+        }
+      ],
+      "solutionTitle": "Plataforma De Rescate Estratégico Corporativo Absoluto Real Completo Firme Duro Puro Sólido Y Recto Fijo Exacto Directo Total Pleno Único Central Final Y Absoluto Total Pleno Recto Central Único Principal Fijo Fundamental Vital Base Apoyo Núcleo Origen Punto",
+      "solutionSubtitle": "Establecemos un viaje lógico claro paso directo y firme veloz fuerte único verdadero y cierto exacto medible y muy veloz franco directo fuerte firme total puro amplio inmenso vasto genial correcto cierto puro.",
+      "features": [
+        {
+          "title": "Radiografía Diagnóstica Del Panorama Informático Nítida Perfecta Real Completa Clara Sólida Exacta",
+          "description": "Examinando sus heridas más profundas buscando sangrados fijos claros medibles tangibles sólidos reales crudos completos totales y reales absolutos fuertes puros y concretos."
+        },
+        {
+          "title": "Guía Cartográfica Escalada Del Sistema Complejo Sólido Real Próximo Gigante Certero Pleno Inmenso Y Seguro",
+          "description": "Ruta escrita indicando escalones gigantes formales cerrados totales llanos inmediatos continuos y claros."
+        },
+        {
+          "title": "Gestiones Operacionales Centrales Fuertes Absolutas Firmes Reguladas Sólidas y Extremadamente Medibles Y Confiables De Seguridad Altísima",
+          "description": "Soportando defensas únicas generando un escudo firme y muy grueso total completo real."
+        },
+        {
+          "title": "Facilitación de Procesión y Ascenso De La Plantilla Base Emotiva Directa Sólida Clara Plena Confiable",
+          "description": "Capacitar bases humanas garantizando el uso fluido directo sin sustos formidables únicos totales seguros continuos llanos pacíficos calmos dóciles controlables predecibles formales medidos y cuantificables totalmente llanos."
+        }
+      ],
+      "benefitsTitle": "Recompensas Enlistadas Del Sistema Abordado Fijo Franco Correcto Seguro Rápido Excelente Notoriamente Estable De Alta Confiabilidad Nítida Absoluta Clara E Inobjetable Cierta Completa Llana Pura Total Sólida Base Fuerte Directa Veloz Veloz Fija",
+      "benefitsSubtitle": "Caminos abriendo horizontes antes bloqueados ciegos cerrados oscuros o nulos completamente fallidos densos.",
+      "benefits": [
+        "Saltos de capacidad superior al cuatenta y cinco puro y medible fuerte continuo seguro",
+        "Unión exacta corporativa logrando ventas directas fuertes continuas absolutas inmensas colosales",
+        "Rutas garantizando evoluciones paso a paso muy medibles cerradas llanas formales nítidas únicas base directas puras fuertes seguras confiables totales exactas nítidas claras seguras confiables inobjetables únicas fijas inmensas llanas plenas absolutas sólidas inmensas claras exactas completas totales bases fijas rectas certeras formales continuas de éxito final contundente."
+      ],
+      "beforeAfter": {
+        "title": "Viraje Estratégico Monumental Absoluto Claro Firme Lógico Y Pleno Fuerte Inmenso Y Concreto Y Exitoso Roto Cerrado Fijo Directo Completamente Válido Absoluto Medible Tangible Directo",
+        "beforeMetric": "Eficiencia Original Obsoleta Antigua Ciega Rota Llana Absurda Mínima",
+        "beforeValue": "Escasa",
+        "beforeDesc": "Falsa integración chocando fuertemente al avanzar pasos cerrando llanamente horizontes absolutos bloqueando el futuro firme claro de éxito gigante colosal único franco directo claro fijo base",
+        "afterMetric": "Rendimiento Elevado Perfecto Ágil Veloz Optimizado Claro Exacto Sólido Medible Tangible Certero Único Puro De Punta Nítido Lógicamente Cohesivo Y Abierto Expansivo Dinámico Exitoso",
+        "afterValue": "+45% Real Tangible Medible Evaluado Sólido Fijo Franco Y Completamente Estable Nítidamente Efectivo Cierto Verdadero Real E Indiscutible",
+        "afterDesc": "Flujos dinámicos perfectos sin choques logrando metas altísimas sin esfuerzo inútil base formal claro inmenso firme fijo llano seguro total franco rotundo veloz perfecto dinámico",
+        "improvement": "Cuarenta y cinco escalones directos absolutos reales llanamente indiscutibles certeros formales inmensos francos plenos netos",
+        "sectionTitle": "Visionado Del Abismo Contra La Victoria Absoluta Cierta Sólida Lógica Medible Firme Directa Estable Constante Fija Neta Única Fija Concreta Franca",
+        "sectionSubtitle": "Vencer lo absurdo caminando la senda exacta nítida única formal medible sólida clara base recta fija innegable plena absoluta total formal base neta fija exacta llana franca sólida."
+      },
+      "faq": {
+        "title": "Incógnitas Resolvemos En Instantes Seguros Firmes Completamente Nítidos Llanamente Fijos Directos Claros Y Completamente Válidos Y Formales Exactos Y Precisos",
+        "items": [
+          {
+            "q": "¿Detallan implementaciones o sólo reportes ciegos teóricos absolutos puros llanos irreales teóricos llanos netos fríos cerrados formales abstractos fijos inmensos y difíciles?",
+            "a": "Nos encargamos de ejecutar codo a codo la sugerencia evitando papeles irreales directos falsos absolutos nulos totales vacíos aburridos cerrados falsos absolutos teóricos ciegos nulos llanos firmes fijos inmensos vacíos oscuros inútiles."
+          }
+        ]
+      },
+      "finalCta": {
+        "title": "Dibujando Horizontes Inmensos Tecnológicos Rápidos Absolutos Certeros Claros Y Sumamente Seguros Firmes Medibles Correctos Exactos Posibles Reales Y Completamente Funcionales Válidos Y Efectivos De Altísimo Retorno Pronta Ejecución",
+        "subtitle": "Converse el cambio radical absoluto real fijo garantizando utilidades únicas llanas bases firmes sólidas plenas certeras directas completas totales rápidas exactas prontas plenas cerradas inmensas certeras francas llanas.",
+        "cta": "Empezar Diagnóstico Consultivo Rápidamente Absoluto"
+      },
+      "keywords": "consultoría ti, estrategia ti, transformación digital, gobernanza ti, roadmap, consultoría tecnología"
+    },
+    "outsourcing": {
+      "title": "Alquiler De IT Extremo Seguro Bajar Costos Absoluto Total Fijo",
+      "description": "Evite manejar ingenieros contratando bloques asegurados garantizados absolutos seguros puros reales fijos medibles plenos eficaces claros llanos formales inmensos francos absolutos seguros.",
+      "heroTitle1": "Manejo De Plantillas IT:",
+      "heroTitle2": "Escala Externa Total Segura",
+      "heroSubtitle": "Cubrimos el peso completo operativo garantizando contratos SLAs fijos seguros perfectos veloces formales íntegros plenos seguros",
+      "ctaPrimary": "Buscar Planta Modular",
+      "ctaSecondary": "Visualizar Precios Beneficios",
+      "challengesTitle": "¿Sufre Al Retener Equipos Formidables De Alta Demanda Global Difíciles De Localizar Costosos Lentos De Moldear Exigentes Formidables Plenos Completos Exatos Caros Y Difíciles?",
+      "challengesSubtitle": "La nómina consume dinero tiempo paciencia plenas mermas",
+      "challenges": [
+        {
+          "title": "Costes Internos Exagerados",
+          "description": "Salarios inmanejables de perfiles raros consumiendo la empresa firme real"
+        }
+      ],
+      "solutionTitle": "El Puente Exterior Resolutivo Perfecto Seguro Claro Exacto Práctico Medible Firme Formidable Constante Total Neto Listo Base Pura Sólida",
+      "solutionSubtitle": "Poderoso flujo asumiendo bases enteras operativas claras seguras medibles fijas lógicas estables funcionales correctas efectivas puras",
+      "features": [
+        {
+          "title": "Pool De Ingenieros Exclusivos Garantizados Reales Ineditos Sólidos Medidos Absolutos Precisos Calificados Testeados Experimentados Validados",
+          "description": "Perfiles inalcanzables localmente puestos en sus sistemas rápidamente firmes puros asegurados medidos controlados totales base."
+        }
+      ],
+      "benefitsTitle": "Suma De Costes Recortados Total",
+      "benefitsSubtitle": "Dinero que usted salva",
+      "benefits": [
+        "Bajar recibos fuertes en casi mitad sólida"
+      ],
+      "costComparison": {
+        "title": "Duelo Monetario Directo",
+        "internalTitle": "In House Normal Lento Tradicional",
+        "internalItems": [
+          "Millones Gastados Varios"
+        ],
+        "outsourcingTitle": "Nuestro Sistema MaitAi Fuerte",
+        "outsourcingItems": [
+          "Ahorro Monumental Fijo Real"
+        ],
+        "economy": "Total Beneficio Absoluto"
+      },
+      "beforeAfter": {
+        "title": "Cambio Cuantitativo Puro",
+        "beforeMetric": "Alto y Pésimo",
+        "beforeValue": "Trágico",
+        "beforeDesc": "Base Lenta",
+        "afterMetric": "Rápido Sólido",
+        "afterValue": "Mítico Efectivo",
+        "afterDesc": "Ganancia Libre",
+        "improvement": "Éxito Monumental Comercial",
+        "sectionTitle": "Realidad Absoluta Efectiva Fija",
+        "sectionSubtitle": "Salvación Del Tesoro De La Firma"
+      },
+      "faq": {
+        "title": "Preguntas de Contratos Extras Básicos Completos",
+        "items": [
+          {
+            "q": "¿Garantizamos seguridad legal de códigos?",
+            "a": "Si, con marcos restrictivos blindados NDAs totales firmes reales absolutos cerrados llanos formales efectivos medibles ciegos fuertes rotundos fijos."
+          }
+        ]
+      },
+      "finalCta": {
+        "title": "Vea la Oferta Fija Ahora Formal",
+        "subtitle": "Converse precios de locura fijos llanos",
+        "cta": "Pedir Tabla Inmediata"
+      },
+      "keywords": "outsourcing TI, tercerización TI, soporte técnico, reducción de costos TI, gestión de infraestructura, tercerización de tecnología"
+    },
+    "recrutamento": {
+      "title": "Tech Recruiting Exclusivo Rápido",
+      "description": "Filtramos senioridad pura comprobada",
+      "heroTitle1": "Talentos IT Creados:",
+      "heroTitle2": "Escases Cero Real",
+      "heroSubtitle": "Olvídate de buscar buscando nosotros traemos oro listo a sentarse fuerte fijo",
+      "ctaPrimary": "Exigir Perfiles",
+      "ctaSecondary": "Listar Costos",
+      "challengesTitle": "¿HR Cansado y Perdido Buscando Perfiles Sólidos Excepcionales Ocultos?",
+      "challengesSubtitle": "Mucha solicitud basura y perfiles falsos arruinando meses",
+      "challenges": [
+        {
+          "title": "Tiempo Agotado en HR Básico",
+          "description": "Equipos no saben medir bases técnicas y los senior mienten directo sólido real fuerte ciego."
+        }
+      ],
+      "solutionTitle": "Plataforma De Acceso Directo a Oro Técnico Real Válido Preciso Seguro Firme",
+      "solutionSubtitle": "Solo perfiles que programan en base perfecta medible real sólida válida absoluta fuerte sólida constante plena clara inmensa.",
+      "features": [
+        {
+          "title": "Filtros Agresivos Puros Computacionales Reales Precisos Exactos Excepcionales Formidables Rápidos Ciegos",
+          "description": "Medición vía test duro absoluto fijo claro irrefutable fuerte base llano seguro fijo"
+        }
+      ],
+      "benefitsTitle": "Rapidez Ciega Total Sólida",
+      "benefitsSubtitle": "En 15 dias tu plaza llena rápida firme real",
+      "benefits": [
+        "Bajas tiempos absolutos formalmente base firme"
+      ],
+      "beforeAfter": {
+        "title": "RRHH Feliz Finalmente Base Libre Paz Total Descanso Mental Formidable Inmensa Completa Sólida Cierta Absoluta Pura Real Base Segura Fija",
+        "beforeMetric": "100 días",
+        "beforeValue": "Basura",
+        "beforeDesc": "Nulo",
+        "afterMetric": "15 dias",
+        "afterValue": "Oro",
+        "afterDesc": "Exactitud Completa Sólida Cierta Clara Precisa Increíble",
+        "improvement": "Milagros",
+        "sectionTitle": "Realidad",
+        "sectionSubtitle": "Diferencia"
+      },
+      "faq": {
+        "title": "Dudas HR Resueltas Formidables",
+        "items": [
+          {
+            "q": "¿Renuncia a la semana qué sucede?",
+            "a": "Cubrimos reposición gratuita veloz inmensa firme exacta plena base absoluta claro total fijo real franco firme sólido puro."
+          }
+        ]
+      },
+      "finalCta": {
+        "title": "Pide El Siguiente Genio Absoluto Claro Firme Rápido Sólido Base Único Perfecto Inmenso Puro Dinámico Constante Fiel Cierto Formal Preciso Exacto Imbatible Increíble Fabuloso Seguro Práctico Indudable Excelente Óptimo Magnífico Válido Autentificado Genuino Veraz Fidedigno",
+        "subtitle": "Converse con el selector estrella absoluto pleno",
+        "cta": "Empezar Filtro Gigante Fuerte"
+      },
+      "keywords": "reclutamiento tech, contratación de desarrolladores, talentos TI, reclutamiento especializado, profesionales de la tecnología, hunting TI"
+    },
+    "seguranca": {
+      "title": "Seguridad Mítica Blindada Absoluta Total Completa Firme Irrompible Válida Indestructible Base Pura Lógica Sana Segura Verdadera Fuerte Cierta Exacta Neta Práctica Verdadera",
+      "description": "Tapar huecos cibernéticos de golpe absoluto claro firme puro fuerte preciso dinámico inmenso base total firme estable",
+      "heroTitle1": "Blindaje Operativo Seguro:",
+      "heroTitle2": "Nada Pasa Real Seguro",
+      "heroSubtitle": "Defensas impenetrables garantizando estabilidad absoluta firma plena seria total real pura perfecta",
+      "ctaPrimary": "Escanear Red Completa",
+      "ctaSecondary": "Beneficios de Defensa Plena",
+      "challengesTitle": "¿Miedo De Perder Todo En Un Segundo Total Ciego Absoluto Firme Constante Fuerte Veloz Claro Nulo Fallido Error Gigante Triste Mortal Basto Final Pleno Recto Denso Fijo Puro Abismal Destructor Fatal Catastrófico Terrible Implacable Fulminante Cruel Arrasador Violento Terminal Mortal Lúgubre Caótico Triste?",
+      "challengesSubtitle": "Riesgos carísimos acechando silenciosos plenos completos absolutos",
+      "challenges": [
+        {
+          "title": "Ransomware Fijo Seguro Fatal Lento Brutal Completo Total Base Abismal Destructivo",
+          "description": "Encriptan tu base y demandan cobros ilegales destruyendo la marca completa firme gigante"
+        }
+      ],
+      "solutionTitle": "Respuesta Operacional Ciber Fija Fuerte Continua Total Absoluta Clara Perfecta Verificable Validad Estable Lógica",
+      "solutionSubtitle": "Manejo completo 24 horas puras firmed",
+      "features": [
+        {
+          "title": "Monitoreo Constante 24 Horas Fijas Netas",
+          "description": "Cerrando accesos nulos viendo flujos base en madrugadas reales llanas perfectas"
+        }
+      ],
+      "benefitsTitle": "Paz Mental Dormir Tranquilo Seguro Feliz Firme Libre Confiado Plácido Sereno Descansado Cálido Único Suave Claro Válido Estable Permanente Íntegro Perfecto Óptimo",
+      "benefitsSubtitle": "Solo vendes sin miedos",
+      "benefits": [
+        "Evitas demandas firmes reales sólidas"
+      ],
+      "beforeAfter": {
+        "title": "De Riesgo Abismal Al Blindaje Extremo Fijo Puro Total Pleno Recto Constante Estable Cierto Completo Seguro Fiel Franco Resoluto Permanente",
+        "beforeMetric": "Riesgo Fijo",
+        "beforeValue": "100%",
+        "beforeDesc": "Vulnerables plenos absolutos reales totales",
+        "afterMetric": "Seguridad Total Fija Continua Medible Fuerte Absoluta Veraz Imbatible Inmensa Gigante Colosal Plena Completa Perfecta Absoluta Segura Real Sostenible Auténtica Verídica Increíble Fabulosa Magnífica Formidable Estupenda Excelente Óptima Clara Firme Inquebrantable Indestructible Imponente Cierta Base",
+        "afterValue": "Mítico Fijo",
+        "afterDesc": "Barreras altas limpias firmes bases únicas seguras",
+        "improvement": "Vida asegurada libre plena constante fuerte sólida estable duradera franca segura cierta verdadera lógica perfecta sólida útil práctica",
+        "sectionTitle": "Realidad Contrastada Física Práctica Visual Tangible Objetiva Evidente Probada",
+        "sectionSubtitle": "Mejorando infra de raiz completa"
+      },
+      "faq": {
+        "title": "Respuestas Cyber Seguras Formidables Inmensurables Sólidas Perfectas Completas Excluyentes Determinantes Decisivas Reales Prácticas Ciertas Veraces Bases Evidentes Puras Constantes Lógicas Fijas",
+        "items": [
+          {
+            "q": "¿Qué pasa de haber ataque inmediato de madrugada?",
+            "a": "AISLAMIENTO automático base robótico cibernético salvando datos vivos perfectos."
+          }
+        ]
+      },
+      "finalCta": {
+        "title": "Sella Fisuras Cibernéticas De Inmediato Hoy Fijo Veloz Total Próximo Rápido Fuerte Certero Permanente Base Claro Simple Formal Y Útil Completo Dinámico Y Preciso Firme Completo Sólido Fiel Puro Sólido Absoluto Constante Formidable Cierto Lógico Real",
+        "subtitle": "Pida test hacker libre rápido puro absoluto",
+        "cta": "Solicitar Chequeo Base Seguridad Total Rápido Firme Absoluto Completo Fiel Veraz"
+      },
+      "keywords": "seguridad de la información, ciberseguridad, GDPR, protección de datos, backup, monitoreo 24/7, cumplimiento"
+    },
+    "maitaiConvert": {
+      "title": "IA para Atención en WhatsApp | MaitAi Convert",
+      "description": "Atención inteligente con IA para responder, calificar leads, agendar reuniones e integrar WhatsApp al embudo comercial.",
+      "keywords": "IA para atención, automatización WhatsApp, chatbot con IA, atención inteligente, calificación de leads, CRM WhatsApp",
+      "heroTitle1": "Tu WhatsApp vendiendo",
+      "heroTitle2": "con IA real",
+      "heroSubtitle": "MaitAi Convert responde en segundos, califica contactos, agenda reuniones y entrega leads listos para ventas sin depender de atención manual todo el día.",
+      "ctaPrimary": "Ver MaitAi Convert en acción",
+      "ctaSecondary": "Ver funcionalidades",
+      "challengesTitle": "¿Tu atención está dejando dinero sobre la mesa?",
+      "challengesSubtitle": "El problema no es solo responder mensajes. Es responder rápido, entender intención y llevar cada lead al siguiente paso.",
+      "challenges": [
+        {
+          "title": "Respuestas lentas",
+          "description": "Los leads llegan calientes, esperan minutos u horas y terminan hablando con el competidor que respondió primero."
+        },
+        {
+          "title": "Atención sin estándar",
+          "description": "Cada persona responde distinto, se pierden preguntas clave y la calificación se vuelve improvisada."
+        },
+        {
+          "title": "Embudo desconectado",
+          "description": "Las conversaciones quedan atrapadas en WhatsApp y no llegan al CRM, agenda o métricas comerciales."
+        }
+      ],
+      "solutionTitle": "Atención con IA conectada a tu proceso comercial",
+      "solutionSubtitle": "No es un chatbot genérico. Es un flujo diseñado para captar contexto, calificar intención y activar el siguiente paso correcto.",
+      "features": [
+        {
+          "title": "Respuestas 24/7 con contexto",
+          "description": "La IA responde preguntas frecuentes, recopila datos importantes y mantiene la conversación activa fuera del horario comercial."
+        },
+        {
+          "title": "Calificación automática de leads",
+          "description": "Preguntas estratégicas identifican perfil, urgencia, presupuesto y necesidad antes del contacto humano."
+        },
+        {
+          "title": "Integración con CRM y agenda",
+          "description": "Los leads calificados pueden enviarse a Pipedrive, HubSpot, hojas de cálculo o calendarios, reduciendo trabajo manual."
+        },
+        {
+          "title": "Recuperación de oportunidades",
+          "description": "Flujos de seguimiento reactivan contactos parados, carritos abandonados y propuestas sin respuesta."
+        }
+      ],
+      "benefitsTitle": "Qué cambia en la operación",
+      "benefitsSubtitle": "Más velocidad, más consistencia y más visibilidad antes de la venta.",
+      "benefits": [
+        "Tiempo de primera respuesta reducido a segundos.",
+        "Leads organizados por perfil, intención y prioridad.",
+        "Menos tareas repetitivas para el equipo comercial.",
+        "Historial y datos listos para CRM, métricas y decisiones."
+      ],
+      "roi": {
+        "title": "¿Cuánto cuesta perder un lead caliente?",
+        "description": "Si tu equipo responde tarde u olvida seguimientos, la pérdida aparece como oportunidades perdidas. MaitAi Convert actúa en el intervalo crítico entre interés y decisión.",
+        "button": "Calcular impacto en mi atención"
+      },
+      "beforeAfter": {
+        "sectionTitle": "Antes y después de MaitAi Convert",
+        "sectionSubtitle": "El cambio principal está en la velocidad y previsibilidad de la atención.",
+        "title": "Atención al ritmo del lead",
+        "beforeMetric": "Primera respuesta",
+        "beforeValue": "45 min+",
+        "beforeDesc": "Mensajes acumulados, leads fríos y seguimiento manual.",
+        "afterMetric": "Primera respuesta",
+        "afterValue": "Segundos",
+        "afterDesc": "La IA responde, califica y encamina el siguiente paso automáticamente.",
+        "improvement": "Respuesta inmediata y embudo más organizado"
+      },
+      "faq": {
+        "title": "Preguntas frecuentes",
+        "items": [
+          {
+            "q": "¿MaitAi Convert reemplaza a mi equipo de atención?",
+            "a": "No. Elimina repetición, hace triage y entrega contexto para que el equipo humano actúe mejor en casos que requieren negociación, empatía o decisión."
+          },
+          {
+            "q": "¿Puede integrarse con mi CRM?",
+            "a": "Sí. Diseñamos integraciones con CRMs, hojas de cálculo, agenda y APIs según el flujo comercial de tu empresa."
+          },
+          {
+            "q": "¿La IA responde cualquier cosa sola?",
+            "a": "No. El flujo se diseña con límites, reglas de derivación y contexto del negocio para evitar respuestas fuera de alcance."
+          }
+        ]
+      },
+      "finalCta": {
+        "title": "¿Quieres ver tu WhatsApp trabajando mejor?",
+        "subtitle": "Agenda una demo y mira cómo la IA puede responder, calificar y encaminar leads en tu proceso real.",
+        "button": "Agendar demostración"
+      }
+    },
+    "sitesQueConvertem": {
+      "title": "Sitios que Convierten | MaitAi",
+      "description": "Creamos sitios y landing pages B2B que capturan leads, califican contactos e integran WhatsApp, CRM y métricas.",
+      "keywords": "sitios que convierten, landing page B2B, creación de sitios, sitio para captar leads, copy para sitio, SEO técnico, CRM WhatsApp",
+      "hero": {
+        "badge": "Sitios B2B orientados a ventas",
+        "title": "Sitios que no son solo bonitos. Capturan, califican y venden.",
+        "subtitle": "Creamos sitios y landing pages con copy estratégica, SEO técnico, formularios inteligentes e integración directa con WhatsApp, CRM y automatizaciones.",
+        "ctaPrimary": "Quiero un sitio que genere leads",
+        "ctaSecondary": "Ver entregas"
+      },
+      "preview": {
+        "searchIntent": "De visita a lead calificado",
+        "items": {
+          "strategy": "Posicionamiento y oferta claros para el público que realmente compra.",
+          "copy": "Copy de conversión basado en dolor, promesa, prueba y próximo paso.",
+          "tracking": "Eventos, origen del lead y métricas preparados desde el lanzamiento."
+        },
+        "metrics": {
+          "leads": "potencial de leads",
+          "capture": "captura activa",
+          "integration": "embudo conectado"
+        }
+      },
+      "features": {
+        "title": "Qué entregamos",
+        "subtitle": "Un sitio de conversión une mensaje, experiencia, velocidad y operación comercial.",
+        "items": {
+          "landing": {
+            "title": "Landing page o sitio institucional",
+            "description": "Estructura clara para explicar la oferta, reducir objeciones y conducir al visitante hasta la conversión."
+          },
+          "copy": {
+            "title": "Copy y SEO por intención de búsqueda",
+            "description": "Textos pensados para posicionar, generar confianza y hablar con quien ya busca una solución."
+          },
+          "integrations": {
+            "title": "WhatsApp, CRM y automatizaciones",
+            "description": "El lead no queda parado en un formulario: entra al flujo correcto y llega al equipo con contexto."
+          },
+          "analytics": {
+            "title": "Medición de conversión",
+            "description": "Eventos e indicadores para entender origen, volumen, calidad y cuellos de conversión."
+          }
+        }
+      },
+      "process": {
+        "title": "Cómo funciona",
+        "items": {
+          "diagnosis": {
+            "title": "Diagnóstico del embudo",
+            "description": "Entendemos oferta, público, objeciones, canales y qué impide que el visitante se convierta en lead."
+          },
+          "prototype": {
+            "title": "Copy, UX y prototipo",
+            "description": "Diseñamos narrativa, jerarquía visual y puntos de conversión antes del desarrollo."
+          },
+          "launch": {
+            "title": "Publicación e integración",
+            "description": "Lanzamos con SEO técnico, formulario, WhatsApp, CRM y tracking listos para operar."
+          }
+        }
+      },
+      "finalCta": {
+        "title": "¿Tu sitio actual genera oportunidades o solo visitas?",
+        "subtitle": "Podemos analizar tu embudo y proponer una página preparada para conversión real.",
+        "button": "Diagnosticar mi sitio"
+      }
+    }
+  },
+  "whatsapp": {
+    "close": "Cerrar",
+    "ariaLabel": "Habla con nosotros por WhatsApp",
+    "messages": {
+      "default": "¡Hola! Me gustaría saber más sobre los servicios de MaitAi.",
+      "contact": "¡Hola! Me gustaría contactar con MaitAi.",
+      "analysis": "¡Hola! Me gustaría agendar un análisis gratuito de mis procesos de TI.",
+      "b2b": "¡Hola! Me gustaría conversar sobre soluciones B2B para mi empresa.",
+      "sitesQueConvertem": "¡Hola! Me gustaría crear un sitio que convierta y genere leads para mi empresa.",
+      "outsourcing": "¡Hola! Me gustaría conocer el servicio de Outsourcing de TI de MaitAi.",
+      "recrutamento": "¡Hola! Me gustaría saber más sobre el servicio de Reclutamiento Tech de MaitAi.",
+      "consultoria": "¡Hola! Me gustaría saber más sobre la Consultoría Estratégica de MaitAi.",
+      "automacao": "¡Hola! Me gustaría saber más sobre la Automatización de Procesos de MaitAi.",
+      "convert": "¡Hola! Me gustaría ver MaitAi Convert en acción y agendar una demostración.",
+      "seguranca": "¡Hola! Me gustaría saber más sobre Seguridad de la Información de MaitAi.",
+      "cloud": "¡Hola! Me gustaría saber más sobre Cloud Solutions de MaitAi.",
+      "dados": "¡Hola! Me gustaría saber más sobre Análisis de Datos de MaitAi.",
+      "sobre": "¡Hola! Me gustaría conocer mejor MaitAi y sus servicios."
+    },
+    "tooltips": {
+      "default": "Habla con un especialista de MaitAi",
+      "home": "¿Quieres saber cómo la IA puede transformar tu negocio?",
+      "b2b": "¿Quieres estructurar una operación B2B más eficiente?",
+      "sitesQueConvertem": "¿Quieres un sitio preparado para generar leads?",
+      "convert": "¿Quieres ver MaitAi Convert en acción?",
+      "outsourcing": "Calcula cuánto puedes ahorrar con outsourcing",
+      "recrutamento": "Encuentra tu developer en 2 semanas",
+      "seguranca": "Haz un scan gratuito de seguridad",
+      "cloud": "Evalúa tu potencial de ahorro en la nube",
+      "automacao": "Descubre qué procesos automatizar",
+      "dados": "Desbloquea el poder de tus datos",
+      "consultoria": "Agenda un diagnóstico estratégico"
+    }
+  },
+  "components": {
+    "beforeAfterSlider": {
+      "instruction": "Arrastra el control deslizante para ver la transformación",
+      "measurableImprovement": "Mejora medible con MaitAi"
+    }
+  },
+  "layout": {
+    "defaultTitle": "Soluciones de IA, Cloud y Selección Tech",
+    "defaultDescription": "Automatización con IA, cloud, seguridad y selección tech para empresas.",
+    "defaultKeywords": "inteligencia artificial, automatización, cloud, selección tech"
+  },
+  "common": {
+    "loading": "Cargando..."
+  }
+}

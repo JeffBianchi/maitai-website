@@ -1,0 +1,1426 @@
+{
+  "header": {
+    "home": "Home",
+    "about": "Sobre a Maitai",
+    "solutions": "Nossas Soluções",
+    "contact": "Contato",
+    "cta": "Falar com Especialista",
+    "b2b": "Apresentação B2B"
+  },
+  "footer": {
+    "description": "Transformamos operações empresariais com Inteligência Artificial. Da segurança cibernética inquebrável à automação de vendas e atração de talentos de elite.",
+    "copyright": "© {{year}} Maitai Consultoria. Todos os direitos reservados.",
+    "location": "São Paulo, SP, Atendimento em todo o Brasil"
+  },
+  "pillars": {
+    "iaAutomacao": {
+      "name": "IA & Automação"
+    },
+    "infraestrutura": {
+      "name": "Infraestrutura & Segurança"
+    },
+    "pessoasOperacoes": {
+      "name": "Pessoas & Operações"
+    }
+  },
+  "hero": {
+    "title1": "Escale sua operação com",
+    "title2": "Inteligência",
+    "title3": "Artificial.",
+    "subtitle": "De automação de vendas 24/7 a cibersegurança inquebrável. Reduza custos, elimine tarefas manuais e contrate talentos de elite em tempo recorde.",
+    "benefits": [
+      "Automação que atende, qualifica e vende 24/7",
+      "Dashboards preditivos que tomam decisões por você",
+      "Recrutamento Tech 50% mais rápido com SLA garantido"
+    ],
+    "ctaPrimary": "Explorar Soluções de IA",
+    "ctaSecondary": "Ver Soluções"
+  },
+  "whyUs": {
+    "title": "A única consultoria onde IA é método, não apenas teoria.",
+    "subtitle": "Há mais de 10 anos, ajudamos empresas a escalar operações, blindar dados e contratar talentos. Reduza gargalos operacionais com tecnologia de ponta.",
+    "stats": {
+      "projects": "+200 Projetos",
+      "projectsLabel": "Com IA integrada",
+      "companies": "50+ Empresas",
+      "companiesLabel": "Protegidas e otimizadas",
+      "satisfaction": "98% Satisfação",
+      "satisfactionLabel": "Taxa de retenção de clientes"
+    },
+    "cta": "Saiba Mais Sobre Nós"
+  },
+  "solutions": {
+    "title": "Nossas Soluções",
+    "subtitle": "Explore nosso portfólio completo de serviços em TI e IA, focados em resultados concretos e mensuráveis para o crescimento do seu negócio.",
+    "learnMore": "Conhecer Solução",
+    "keyFeatures": "Principais Recursos:"
+  },
+  "services": {
+    "iaAutomacao_DUP": {
+      "name": "IA & Automação Inteligente",
+      "description": "Escale seu atendimento e elimine processos manuais criando motores de Inteligência Artificial para operar 24/7 na sua empresa.",
+      "benefit": "ROI Imediato na operação",
+      "features": [
+        "MaitAI Convert (WhatsApp AI)",
+        "Automação de Processos (RPA)",
+        "Análise de Dados Avançada",
+        "Dashboards e Machine Learning"
+      ]
+    },
+    "escalabilidade": {
+      "name": "Escalabilidade de Times",
+      "description": "Encontre, contrate ou terceirize esquadrões inteiros. Os melhores talentos validadores do mercado, prontos para atuar (SLA garantido).",
+      "benefit": "50% menos tempo de contratação",
+      "features": [
+        "Recrutamento Tech Especializado",
+        "Outsourcing de TI",
+        "Rede Exclusiva de Talentos",
+        "Engenheiros Validados Tecnicamente"
+      ]
+    },
+    "infraestrutura_DUP": {
+      "name": "Infraestrutura e Segurança",
+      "description": "A fundação invisível e inquebrável por trás das grandes empresas. Arquitetura em nuvem e blindagem cibernética completa.",
+      "benefit": "100% de proteção contra ameaças",
+      "features": [
+        "Arquitetura e Migração Cloud",
+        "Segurança da Informação",
+        "Compliance e Adequação LGPD",
+        "Consultoria Estratégica em TI"
+      ]
+    },
+    "analiseDados": {
+      "name": "Análise de Dados",
+      "description": "Transforme dados em decisões estratégicas",
+      "benefit": "Aumento de 30% nas vendas",
+      "features": [
+        "Dashboards Interativos",
+        "Modelos Preditivos",
+        "Big Data & Analytics",
+        "Alertas Inteligentes"
+      ]
+    },
+    "automacao": {
+      "name": "Automação de Processos",
+      "description": "Reduza erros manuais e ganhe produtividade",
+      "benefit": "Redução de 70% em tarefas manuais",
+      "features": [
+        "RPA Avançado",
+        "Integração de Sistemas",
+        "Monitoramento Contínuo",
+        "Zero Erros Operacionais"
+      ]
+    },
+    "cloud": {
+      "name": "Cloud Solutions",
+      "description": "Migração e infraestrutura na nuvem",
+      "benefit": "Redução de 60% nos custos",
+      "features": [
+        "Migração Segura",
+        "Arquitetura Otimizada",
+        "Alta Disponibilidade",
+        "Monitoramento 24/7"
+      ]
+    },
+    "consultoria": {
+      "name": "Consultoria de TI",
+      "description": "Estratégia tecnológica para seu negócio",
+      "benefit": "Aumento de 45% na eficiência",
+      "features": [
+        "Diagnóstico Completo",
+        "Roadmap de TI",
+        "Governança",
+        "Gestão de Mudanças"
+      ]
+    },
+    "outsourcing": {
+      "name": "Outsourcing de TI",
+      "description": "Terceirização completa de serviços de TI",
+      "benefit": "Economia de até 50%",
+      "features": [
+        "Profissionais Validados",
+        "SLA Garantido",
+        "Gestão Proativa",
+        "Suporte 24/7"
+      ]
+    },
+    "recrutamento": {
+      "name": "Recrutamento Tech",
+      "description": "Seleção dos melhores profissionais de TI",
+      "benefit": "50% menos tempo de contratação",
+      "features": [
+        "Busca Especializada",
+        "Validação Técnica",
+        "Garantia de Reposição",
+        "Candidatos Ideais"
+      ]
+    },
+    "seguranca": {
+      "name": "Segurança da Informação",
+      "description": "Proteção de dados e conformidade",
+      "benefit": "100% de Proteção",
+      "features": [
+        "Auditoria Completa",
+        "Monitoramento Ativo",
+        "Adequação à LGPD",
+        "Testes de Invasão"
+      ]
+    },
+    "maitaiConvert": {
+      "name": "MaitAi Convert",
+      "description": "IA especializada para conversão",
+      "benefit": "Até +65% de conversão",
+      "features": [
+        "Atendimento 24/7",
+        "Qualificação Automática",
+        "Integração com CRM",
+        "IA Conversacional"
+      ]
+    },
+    "sitesQueConvertem": {
+      "name": "Sites que Convertem",
+      "description": "Landing pages e sites B2B orientados a leads",
+      "benefit": "Mais contatos qualificados",
+      "features": [
+        "Copy estratégica",
+        "SEO técnico",
+        "Integração WhatsApp/CRM",
+        "Métricas de conversão"
+      ]
+    }
+  },
+  "finalCta": {
+    "title": "Sua empresa ainda opera sem IA?",
+    "subtitle": "A cada dia com processos manuais, você perde velocidade e conversão. Fale com nossos especialistas e descubra como a automação inteligente pode escalar seu negócio.",
+    "cta": "Iniciar Diagnóstico Gratuito"
+  },
+  "notFound": {
+    "title": "Página não encontrada",
+    "message": "A página que você procura não existe ou foi movida.",
+    "backHome": "Voltar para o início"
+  },
+  "accessibility": {
+    "skipToContent": "Pular para o conteúdo",
+    "openMenu": "Abrir menu",
+    "closeMenu": "Fechar menu",
+    "toggleTheme": "Alternar tema",
+    "changeLanguage": "Alterar idioma",
+    "close": "Fechar",
+    "previous": "Anterior",
+    "next": "Próximo",
+    "morePages": "Mais páginas",
+    "more": "Mais",
+    "toggleSidebar": "Alternar barra lateral",
+    "previousSlide": "Slide anterior",
+    "nextSlide": "Próximo slide"
+  },
+  "languageSelector": {
+    "label": "Idioma"
+  },
+  "pages": {
+    "contato": {
+      "title": "Contato, Fale com a MaitAi",
+      "description": "Entre em contato com a MaitAi. Resposta em até 24h.",
+      "keywords": "contato maitai, fale conosco, análise gratuita TI, suporte TI, consultoria, orçamento TI",
+      "heroTitle1": "Fale com a",
+      "heroTitle2": "MaitAi",
+      "heroSubtitle": "Estamos prontos para ajudar sua empresa a escalar com tecnologia.",
+      "formTitle": "Envie sua Mensagem",
+      "formSubtitle": "Preencha o formulário e retornaremos em até 24 horas úteis.",
+      "infoTitle": "Informações de Contato",
+      "infoSubtitle": "Você também pode nos encontrar pelos canais abaixo.",
+      "info": [
+        {
+          "title": "Email",
+          "description": "Resposta rápida e garantida."
+        },
+        {
+          "title": "WhatsApp",
+          "description": "Atendimento imediato e direto."
+        },
+        {
+          "title": "Localização",
+          "description": "Atendimento completo, presencial e remoto."
+        },
+        {
+          "title": "Horário de Atendimento",
+          "details": "Seg–Sex, 9h–18h",
+          "description": "Atendimento garantido em horário comercial."
+        }
+      ],
+      "form": {
+        "title": "Formulário de Contato",
+        "nameLabel": "Nome Completo",
+        "namePlaceholder": "Seu nome completo",
+        "emailLabel": "Email Profissional",
+        "emailPlaceholder": "seu@email.com",
+        "companyLabel": "Empresa (opcional)",
+        "companyPlaceholder": "Nome da sua empresa",
+        "messageLabel": "Sua Mensagem",
+        "messagePlaceholder": "Descreva como podemos ajudar sua empresa...",
+        "submitButton": "Enviar Mensagem",
+        "sending": "Enviando...",
+        "invalidEmailTitle": "Email inválido",
+        "invalidEmailDesc": "Por favor, informe um endereço de email válido.",
+        "successTitle": "Mensagem enviada!",
+        "successDesc": "Obrigado pelo contato. Retornaremos em até 24 horas úteis.",
+        "errorTitle": "Erro ao enviar",
+        "errorDescGeneric": "Ocorreu um erro ao enviar sua mensagem. Tente novamente.",
+        "errorSending": "Falha ao enviar a mensagem."
+      },
+      "whatsappCta": {
+        "title": "Prefere conversar agora?",
+        "subtitle": "Fale diretamente com nossa equipe pelo WhatsApp.",
+        "button": "Abrir WhatsApp"
+      },
+      "quickAnalysis": {
+        "title": "Análise Gratuita",
+        "description": "Solicite uma análise gratuita do seu cenário de TI.",
+        "button": "Solicitar Análise"
+      }
+    },
+    "sobre": {
+      "title": "Sobre a MaitAi, 10+ Anos Transformando TI em Resultados",
+      "description": "200+ projetos entregues, 50+ empresas atendidas, 98% de satisfação. Conheça a equipe que reduz custos de TI e encontra os melhores talentos tech do Brasil.",
+      "heroTitle1": "Somos a",
+      "heroTitle2": "MaitAi",
+      "heroSubtitle": "Uma consultoria especializada em transformação digital, com foco em resultados concretos e mensuráveis. Há mais de uma década ajudando empresas a otimizar suas operações de TI.",
+      "missionTitle": "Nossa Missão",
+      "missionText": "Democratizar o acesso à tecnologia de ponta, permitindo que empresas de todos os tamanhos possam se beneficiar de soluções inteligentes e eficientes. Acreditamos que a tecnologia deve ser um facilitador, não um obstáculo.",
+      "commitmentTitle": "Nosso Compromisso",
+      "commitList": [
+        "Reduzir custos operacionais através da otimização tecnológica",
+        "Encontrar e recrutar os melhores talentos tech do mercado",
+        "Implementar soluções de IA que geram resultados mensuráveis",
+        "Garantir a segurança e proteção dos dados empresariais"
+      ],
+      "stats": {
+        "projects": "Projetos Entregues",
+        "companies": "Empresas Atendidas",
+        "satisfaction": "Satisfação dos Clientes",
+        "experience": "Anos de Experiência"
+      },
+      "valuesTitle": "Nossos Valores",
+      "valuesSubtitle": "Os princípios que guiam nossa forma de trabalhar e nos relacionar com nossos clientes.",
+      "values": [
+        {
+          "title": "Inovação",
+          "description": "Utilizamos as mais recentes tecnologias e metodologias para entregar soluções de ponta."
+        },
+        {
+          "title": "Confiabilidade",
+          "description": "Nosso compromisso é com a segurança, qualidade e entrega no prazo combinado."
+        },
+        {
+          "title": "Parceria",
+          "description": "Trabalhamos como uma extensão da sua equipe, focados no sucesso do seu negócio."
+        },
+        {
+          "title": "Resultados",
+          "description": "Medimos nosso sucesso pelos resultados concretos que entregamos aos clientes."
+        }
+      ],
+      "expertiseTitle": "Nossa Expertise",
+      "expertiseSubtitle": "Áreas de especialização onde entregamos resultados excepcionais.",
+      "expertiseList": [
+        "Outsourcing de TI com profissionais certificados",
+        "Recrutamento de talentos tech especializados",
+        "Desenvolvimento de soluções com IA",
+        "Automação de processos empresariais",
+        "Análise avançada de dados e Business Intelligence",
+        "Segurança da Informação e compliance",
+        "Migração e otimização de infraestrutura Cloud",
+        "Consultoria estratégica em transformação digital"
+      ],
+      "finalCta": {
+        "title": "Vamos Conversar?",
+        "subtitle": "Conheça como nossa experiência e expertise podem transformar a operação de TI da sua empresa.",
+        "button": "Fale com Nossa Equipe"
+      },
+      "keywords": "sobre maitai, consultoria TI, equipe especializada, experiência TI, valores empresa, transformação digital"
+    },
+    "home": {
+      "seo": {
+        "title": "MaitAi Consultoria",
+        "description": "Consultoria TI e IA para sua empresa.",
+        "keywords": "TI, IA, Consultoria"
+      },
+      "heroImageAlt": "MaitAi Dashboard",
+      "robot": {
+        "title": "MaitAi AI Agent",
+        "badge": "Automação + IA"
+      }
+    },
+    "adminContacts": {
+      "title": "Mensagens Recebidas",
+      "username": "Usuário",
+      "password": "Senha",
+      "tableDate": "Data",
+      "tableName": "Nome",
+      "tableEmail": "Email",
+      "tableCompany": "Empresa",
+      "tableMessage": "Mensagem",
+      "tableActions": "Ações",
+      "loginTitle": "Acesso Restrito",
+      "loginDesc": "Entre com suas credenciais para acessar as mensagens.",
+      "loginSubmit": "Entrar",
+      "invalidCreds": "Credenciais inválidas",
+      "deleteSuccess": "A mensagem foi removida com sucesso.",
+      "deleteConfirm": "Tem certeza?",
+      "deleteCta": "Mensagem será removida permanentemente."
+    },
+    "b2b": {
+      "title": "Soluções B2B, MaitAi",
+      "description": "Transforme seu negócio com sistemas web de alta conversão, integrações e atendimento inteligente com IA.",
+      "hero": {
+        "title": "Sua empresa vendendo e atendendo.\nMesmo quando você está dormindo.",
+        "subtitle": "Criamos sistemas web de alta conversão integrados a robôs de atendimento com Inteligência Artificial. Sua empresa captura, qualifica e fecha vendas no piloto automático, sem depender de processos manuais ou planilhas perdidas.",
+        "ctaPrimary": "Agendar Diagnóstico Gratuito",
+        "ctaSecondary": "Ver como funciona ↓",
+        "reinforcement": "Arquitetura global · Conformidade total GDPR · Sistemas entregues para Europa e América"
+      },
+      "pain": {
+        "title": "Reconhece alguma dessas situações no seu dia a dia?",
+        "transition": "Para cada uma dessas dores, nós construímos um sistema. Não uma ferramenta isolada. Um sistema.",
+        "items": {
+          "whatsapp": {
+            "title": "WhatsApp lento e sobrecarregado?",
+            "desc": "Mensagens acumulando sem resposta enquanto seus clientes perdem a paciência e fecham com o concorrente que atendeu primeiro."
+          },
+          "leads": {
+            "title": "Leads frios sem retorno?",
+            "desc": "Formulários do site que chegam no e-mail e ficam sem seguimento. Um lead que não é contatado em 5 minutos esfria e dificilmente converte."
+          },
+          "schedules": {
+            "title": "Sistemas desconectados?",
+            "desc": "Seu site, CRM, faturamento e WhatsApp não conversam entre si, gerando horas de trabalho manual copiando e colando dados todos os dias."
+          },
+          "billing": {
+            "title": "Burocracia e faturamento manual?",
+            "desc": "Emitir notas fiscais, recibos e atualizar o ERP à mão depois de cada venda concluída, perdendo tempo estratégico com tarefas operacionais."
+          },
+          "growth": {
+            "title": "Crescimento sem estrutura técnica?",
+            "desc": "Sua equipe é enxuta e não tem tempo nem conhecimento para gerenciar produto, backlog e fornecedores de tecnologia ao mesmo tempo."
+          }
+        }
+      },
+      "solutions": {
+        "title": "Nossas Soluções",
+        "items": {
+          "leads": {
+            "name": "Máquina de Leads",
+            "desc": "Desenvolvemos páginas de altíssima conversão integradas diretamente ao seu CRM ou WhatsApp. O visitante chega, realiza uma ação e entra instantaneamente no funil.",
+            "benefit": "Do clique ao contato em segundos.",
+            "tag": "↑ 3× mais leads",
+            "icon": "MousePointerClick"
+          },
+          "whatsapp": {
+            "name": "Atendimento Inteligente via WhatsApp",
+            "desc": "Implementamos fluxos automatizados inteligentes que respondem a dúvidas frequentes, qualificam o perfil do lead e agendam reuniões na sua agenda 24/7.",
+            "benefit": "Seu WhatsApp nunca mais perde vendas.",
+            "tag": "Atendimento 24/7",
+            "icon": "Bot"
+          },
+          "crm": {
+            "name": "Integração de CRM e Funil de Vendas",
+            "desc": "Conectamos de forma fluida o seu site, campanhas e CRMs (HubSpot, Pipedrive). Tenha a certeza de que nenhum dado de cliente será perdido ou duplicado.",
+            "benefit": "Visibilidade total. Zero perda.",
+            "tag": "100% integrado",
+            "icon": "GitMerge"
+          },
+          "billing": {
+            "name": "Integração de Faturamento Local",
+            "desc": "Automatizamos a emissão de faturas e recibos conectando seu fluxo de vendas diretamente a softwares certificados pela AT (Moloni, InvoiceXpress, PHC, Cegid).",
+            "benefit": "Conformidade fiscal sem trabalho manual.",
+            "tag": "Mercado PT/EU",
+            "icon": "FileText"
+          },
+          "po": {
+            "name": "Fractional Product Owner (Consultoria)",
+            "desc": "Liderança experiente para traduzir objetivos de negócio em arquitetura de software, gerenciar fornecedores de tecnologia e guiar o desenvolvimento.",
+            "benefit": "A cabeça técnica que sua empresa precisa, no momento certo.",
+            "tag": "Nível Estratégico",
+            "icon": "Award"
+          },
+          "sites": {
+            "name": "Sites e Landing Pages",
+            "desc": "Desenvolvemos sites institucionais, landing pages e portais focados em altíssima conversão. Design premium, performance extrema e integração nativa com o seu funil de vendas.",
+            "benefit": "Sua vitrine digital focada em resultados.",
+            "tag": "Web e Portais",
+            "icon": "MousePointerClick"
+          }
+        }
+      },
+      "niches": {
+        "title": "Nichos que Atendemos",
+        "items": {
+          "health": {
+            "name": "Clínicas e Saúde",
+            "pain": "Agenda cheia de faltas e confirmações manuais demoradas.",
+            "solution": "Agendamento self-service com lembretes automáticos.",
+            "icon": "Activity"
+          },
+          "realestate": {
+            "name": "Imobiliárias",
+            "pain": "Triagem de potenciais inquilinos e chamados por telefone.",
+            "solution": "Portal integrado com robôs de triagem de leads.",
+            "icon": "Building"
+          },
+          "ecommerce": {
+            "name": "E-commerces",
+            "pain": "Faturamento manual pós-venda e carrinhos abandonados.",
+            "solution": "Faturamento automático e recuperação via WhatsApp.",
+            "icon": "ShoppingBag"
+          },
+          "startups": {
+            "name": "Startups e SaaS",
+            "pain": "Time pequeno e integrações quebradas sem dono.",
+            "solution": "Conectores robustos de APIs oficiais e escaláveis.",
+            "icon": "Terminal"
+          }
+        }
+      },
+      "differential": {
+        "title": "O Diferencial MaitAI",
+        "items": {
+          "architecture": {
+            "title": "Arquitetura robusta, não gambiarra",
+            "desc": "Cada sistema é construído para escalar, utilizando APIs oficiais, documentação detalhada e as melhores práticas de engenharia de software."
+          },
+          "product": {
+            "title": "Visão de produto, não de execução",
+            "desc": "Pensamos como founders, entregamos como engenheiros. A tecnologia é apenas o meio; a eficiência da sua equipe e seus lucros são o fim."
+          },
+          "global": {
+            "title": "Padrões globais, entrega local",
+            "desc": "Operamos em conformidade com o GDPR, com compatibilidade nativa com softwares europeus e faturamento em EUR/USD."
+          },
+          "ia": {
+            "title": "Entrega rápida acelerada por IA",
+            "desc": "Utilizamos metodologias ágeis e desenvolvimento assistido por IA de última geração para encurtar prazos mantendo rigor técnico."
+          }
+        }
+      },
+      "howItWorks": {
+        "title": "Como Funciona",
+        "items": {
+          "diagnosis": {
+            "title": "1. Diagnóstico (Gratuito)",
+            "desc": "Mapeamento focado de gargalos onde seu negócio perde dinheiro, tempo ou clientes."
+          },
+          "architecture": {
+            "title": "2. Arquitetura da Solução",
+            "desc": "Desenhamos o sistema ideal, fluxos de automações e integrações para sua aprovação antes de programarmos."
+          },
+          "delivery": {
+            "title": "3. Implementação e Entrega",
+            "desc": "Construção rápida, testes exaustivos e entrega do sistema documentado e pronto para operar."
+          }
+        }
+      },
+      "cta": {
+        "title": "Pronto para colocar sua operação no piloto automático?",
+        "subtitle": "Agende seu diagnóstico gratuito de 30 minutos e fale diretamente com um especialista, sem pressão comercial.",
+        "btn": "Agendar Diagnóstico Gratuito",
+        "notice": "Atenção: Ao enviar este formulário, você será inserido em uma de nossas automações internas e receberá uma mensagem de contato no seu WhatsApp em poucos segundos. Sem intervenção humana.",
+        "footnote": "É a melhor forma que conhecemos de mostrar o valor do nosso trabalho.",
+        "form": {
+          "nameLabel": "Nome Completo",
+          "namePlaceholder": "Seu nome",
+          "emailLabel": "E-mail Corporativo",
+          "emailPlaceholder": "exemplo@empresa.com",
+          "companyLabel": "Nome da Empresa",
+          "companyPlaceholder": "Minha Empresa",
+          "messageLabel": "Sua principal dor ou necessidade",
+          "messagePlaceholder": "Descreva brevemente o que você gostaria de automatizar ou resolver..."
+        }
+      },
+      "video": {
+        "title": "Conheça um pouco do nosso trabalho",
+        "subtitle": "Assista a uma breve demonstração de nossos sistemas e robôs de IA em ação."
+      }
+    },
+    "analiseDados": {
+      "title": "Análise de Dados e BI, Aumente Vendas em 30% com Insights",
+      "description": "Transforme dados brutos em decisões estratégicas. Big Data, Machine Learning e dashboards interativos que aumentam vendas em 30% e retêm 40% mais clientes.",
+      "heroTitle1": "Análise de Dados:",
+      "heroTitle2": "Decisões Inteligentes",
+      "heroSubtitle": "Transformamos seus dados em insights estratégicos. Tome decisões mais assertivas, identifique oportunidades e impulsione o crescimento do seu negócio.",
+      "ctaPrimary": "Falar com Especialista",
+      "ctaSecondary": "Conhecer Benefícios",
+      "challengesTitle": "Sua Empresa Sofre Com Isso?",
+      "challengesSubtitle": "Muitas empresas possuem dados valiosos, mas não sabem como usá-los a seu favor.",
+      "challenges": [
+        {
+          "title": "Excesso de dados, falta de insights",
+          "description": "Grande volume de dados sem uma análise que gere valor para o negócio."
+        },
+        {
+          "title": "Decisões baseadas em \"achismo\"",
+          "description": "Falta de dados concretos para embasar decisões estratégicas importantes."
+        },
+        {
+          "title": "Perda de oportunidades de mercado",
+          "description": "Incapacidade de identificar tendências e padrões de consumo a tempo."
+        }
+      ],
+      "solutionTitle": "Nossa Solução de Análise de Dados",
+      "solutionSubtitle": "Oferecemos uma suíte completa de ferramentas e expertise para extrair o máximo valor dos seus dados.",
+      "features": [
+        {
+          "title": "Big Data & Analytics",
+          "description": "Analisamos grandes volumes de dados para extrair insights valiosos."
+        },
+        {
+          "title": "Machine Learning",
+          "description": "Modelos preditivos que antecipam tendências e comportamentos."
+        },
+        {
+          "title": "Dashboards Interativos",
+          "description": "Visualize seus dados de forma clara e intuitiva para facilitar a tomada de decisão."
+        },
+        {
+          "title": "Relatórios Automatizados",
+          "description": "Receba relatórios personalizados e automáticos com as métricas mais importantes."
+        }
+      ],
+      "benefitsTitle": "Resultados que Você Pode Esperar",
+      "benefitsSubtitle": "Veja os impactos positivos que a cultura de dados pode trazer para sua empresa.",
+      "benefits": [
+        "Aumento de 30% nas vendas com insights de dados",
+        "Redução de 25% em custos operacionais",
+        "Identificação de novas oportunidades de mercado",
+        "Melhora de 40% na retenção de clientes",
+        "Visão 360º do negócio em tempo real",
+        "Decisões estratégicas mais rápidas e assertivas"
+      ],
+      "beforeAfter": {
+        "title": "Transformação com Análise de Dados",
+        "beforeMetric": "Decisões Baseadas em Dados",
+        "beforeValue": "20%",
+        "beforeDesc": "Decisões lentas e baseadas em intuição",
+        "afterMetric": "Decisões Baseadas em Dados",
+        "afterValue": "90%",
+        "afterDesc": "Decisões ágeis e estratégicas",
+        "improvement": "Aumento de 30% nas vendas",
+        "sectionTitle": "Resultados Reais: Antes e Depois da Análise de Dados",
+        "sectionSubtitle": "Veja a diferença entre tomar decisões no escuro e com a clareza dos dados."
+      },
+      "faq": {
+        "title": "Perguntas Frequentes sobre Análise de Dados e BI",
+        "items": [
+          {
+            "q": "Minha empresa precisa de um grande volume de dados para começar?",
+            "a": "Não. Até pequenas bases de dados, como planilhas de vendas, registros de CRM ou dados de e-commerce, já contêm insights valiosos. Começamos com o que você tem e expandimos conforme a maturidade analítica cresce."
+          },
+          {
+            "q": "Quais ferramentas de BI e dashboards vocês utilizam?",
+            "a": "Trabalhamos com Power BI, Looker Studio, Tableau e ferramentas customizadas. A escolha depende do seu ecossistema e das necessidades do negócio. Também construímos dashboards integrados diretamente aos seus sistemas existentes."
+          },
+          {
+            "q": "Quanto tempo leva para ter os primeiros dashboards e insights?",
+            "a": "Os primeiros dashboards ficam prontos em 2 a 4 semanas. Começamos com um diagnóstico dos dados disponíveis, definimos os KPIs prioritários e entregamos uma versão inicial para validação antes de expandir."
+          },
+          {
+            "q": "Os insights de Machine Learning realmente funcionam?",
+            "a": "Sim, quando aplicados corretamente. Nossos modelos de ML são treinados com os dados reais do seu negócio e validados com métricas de precisão antes de ir para produção. Casos comuns incluem previsão de demanda, churn de clientes e segmentação de mercado."
+          }
+        ]
+      },
+      "finalCta": {
+        "title": "Pronto para Desbloquear o Poder dos Seus Dados?",
+        "subtitle": "Agende uma demonstração gratuita e veja como podemos transformar seus dados em uma vantagem competitiva real."
+      },
+      "keywords": "análise de dados, business intelligence, big data, machine learning, dashboards, insights, BI empresarial"
+    },
+    "automacao": {
+      "title": "Automação de Processos com RPA, 70% Menos Tarefas Manuais",
+      "description": "Automatize processos manuais com RPA e IA. Elimine 95% dos erros operacionais, aumente produtividade em 200% e reduza custos em 40%. Análise gratuita.",
+      "heroTitle1": "Automação de Processos:",
+      "heroTitle2": "Elimine Tarefas Manuais",
+      "heroSubtitle": "Automatizamos processos manuais com RPA avançado. Reduza custos, elimine erros e aumente produtividade em até 200% com nossa solução inteligente.",
+      "ctaPrimary": "Falar com Especialista",
+      "ctaSecondary": "Conhecer Benefícios",
+      "challengesTitle": "Principais Desafios que Resolvemos",
+      "challengesSubtitle": "Identifique se sua empresa enfrenta alguns desses problemas comuns com processos manuais.",
+      "challenges": [
+        {
+          "title": "Processos manuais demorados",
+          "description": "Tarefas repetitivas que consomem tempo valioso da equipe"
+        },
+        {
+          "title": "Erros humanos frequentes",
+          "description": "Falhas em processos manuais que geram retrabalho e custos"
+        },
+        {
+          "title": "Dificuldade para escalar",
+          "description": "Processos que não acompanham o crescimento da empresa"
+        }
+      ],
+      "solutionTitle": "Como Nossa Automação Resolve",
+      "solutionSubtitle": "Nossa solução de RPA ataca diretamente cada um dos problemas listados acima.",
+      "features": [
+        {
+          "title": "RPA Avançado",
+          "description": "Robots que executam tarefas complexas com precisão e velocidade"
+        },
+        {
+          "title": "Integração de Sistemas",
+          "description": "Conectamos diferentes plataformas para fluxos automatizados"
+        },
+        {
+          "title": "Monitoramento Contínuo",
+          "description": "Dashboards em tempo real para acompanhar performance"
+        },
+        {
+          "title": "ROI Mensurável",
+          "description": "Métricas claras de retorno sobre investimento em automação"
+        }
+      ],
+      "benefitsTitle": "Benefícios e Resultados Concretos",
+      "benefitsSubtitle": "Veja os ganhos mensuráveis que você terá com nossa automação de processos.",
+      "benefits": [
+        "Redução de 70% em tarefas manuais",
+        "Eliminação de 95% dos erros operacionais",
+        "Aumento de 200% na produtividade",
+        "Economia de 40% nos custos operacionais",
+        "Processos 24/7 sem interrupção",
+        "Relatórios automáticos em tempo real"
+      ],
+      "beforeAfter": {
+        "title": "Transformação com Automação de Processos",
+        "beforeMetric": "Tarefas Manuais",
+        "beforeValue": "100%",
+        "beforeDesc": "Processos lentos e propensos a erros",
+        "afterMetric": "Tarefas Manuais",
+        "afterValue": "30%",
+        "afterDesc": "70% dos processos automatizados",
+        "improvement": "70% redução em tarefas manuais",
+        "sectionTitle": "Resultados Reais: Antes e Depois da Automação",
+        "sectionSubtitle": "Veja a transformação real que nossa automação de processos proporciona para empresas como a sua."
+      },
+      "faq": {
+        "title": "Perguntas Frequentes sobre Automação de Processos",
+        "items": [
+          {
+            "q": "Quais processos podem ser automatizados com RPA?",
+            "a": "Praticamente qualquer tarefa repetitiva e baseada em regras pode ser automatizada: emissão de notas fiscais, conciliação bancária, entrada de dados em ERPs, geração de relatórios, envio de e-mails de cobrança, processamento de pedidos e integração entre sistemas diferentes."
+          },
+          {
+            "q": "Quanto tempo leva para implementar a automação de um processo?",
+            "a": "Depende da complexidade. Processos simples podem ser automatizados em 1 a 2 semanas. Para fluxos mais complexos, com múltiplas integrações de sistemas, o prazo médio é de 4 a 8 semanas. Sempre começamos com um piloto para demonstrar valor rapidamente."
+          },
+          {
+            "q": "A automação é compatível com os sistemas que já uso (ERP, CRM)?",
+            "a": "Sim. Nossos robôs de RPA se integram com praticamente qualquer sistema, seja via API, banco de dados ou até manipulação de interface gráfica. Temos experiência com SAP, TOTVS, Salesforce, HubSpot e muitos outros."
+          },
+          {
+            "q": "A automação vai eliminar empregos na minha empresa?",
+            "a": "Não. A automação elimina tarefas manuais e repetitivas, liberando seus colaboradores para atividades de maior valor, como vendas, atendimento ao cliente e inovação. Na prática, as empresas realocam as pessoas, não as demitem."
+          }
+        ]
+      },
+      "finalCta": {
+        "title": "Automatize Seus Processos Hoje",
+        "subtitle": "Agende uma análise gratuita e descubra quais processos podem ser automatizados para reduzir custos e aumentar a produtividade da sua empresa."
+      },
+      "keywords": "automação processos, RPA, robôs automação, eficiência operacional, redução custos, produtividade, automação empresarial"
+    },
+    "cloud": {
+      "title": "Migração para Nuvem, Reduza Custos de Infraestrutura em 60%",
+      "description": "Migre para AWS, Azure ou Google Cloud com a MaitAi. Reduza custos em 60%, ganhe 99.9% de disponibilidade e escale sob demanda. Avaliação gratuita.",
+      "heroTitle1": "Cloud Solutions:",
+      "heroTitle2": "O Futuro da Sua Infraestrutura",
+      "heroSubtitle": "Leve sua empresa para a nuvem. Reduza custos, ganhe escalabilidade e segurança com nossas soluções de migração e otimização de infraestrutura.",
+      "ctaPrimary": "Falar com Especialista",
+      "ctaSecondary": "Conhecer Benefícios",
+      "challengesTitle": "Sua Infraestrutura Atual Limita Seu Crescimento?",
+      "challengesSubtitle": "Servidores locais podem ser um gargalo para a inovação e um ralo para seus recursos.",
+      "challenges": [
+        {
+          "title": "Infraestrutura local cara e obsoleta",
+          "description": "Altos custos com hardware, manutenção e espaço físico para servidores."
+        },
+        {
+          "title": "Falta de escalabilidade",
+          "description": "Dificuldade para adaptar a infraestrutura às demandas do negócio, seja para mais ou para menos."
+        },
+        {
+          "title": "Baixa disponibilidade e performance",
+          "description": "Sistemas lentos e quedas frequentes que impactam a operação e a experiência do cliente."
+        }
+      ],
+      "solutionTitle": "Nossa Solução Completa em Cloud",
+      "solutionSubtitle": "Cuidamos de todo o processo, da migração à otimização contínua do seu ambiente.",
+      "features": [
+        {
+          "title": "Migração para Nuvem",
+          "description": "Planejamos e executamos a migração da sua infraestrutura para a nuvem de forma segura e sem impacto."
+        },
+        {
+          "title": "Gestão e Otimização",
+          "description": "Gerenciamos seu ambiente na nuvem, otimizando recursos para garantir o melhor custo-benefício."
+        },
+        {
+          "title": "Monitoramento de Performance",
+          "description": "Acompanhamos a performance dos seus sistemas 24/7 para garantir a máxima disponibilidade."
+        },
+        {
+          "title": "Arquitetura de Soluções",
+          "description": "Desenhamos a arquitetura ideal na nuvem para suas aplicações, focando em performance e segurança."
+        }
+      ],
+      "benefitsTitle": "Benefícios da Nuvem para o Seu Negócio",
+      "benefitsSubtitle": "Veja como a nuvem pode impulsionar sua empresa para o próximo nível.",
+      "benefits": [
+        "Redução de até 60% nos custos de infraestrutura",
+        "Escalabilidade para acompanhar o crescimento do negócio",
+        "Aumento de 99.9% na disponibilidade dos sistemas",
+        "Performance otimizada para melhor experiência do usuário",
+        "Segurança de dados com os melhores provedores de nuvem",
+        "Foco no seu negócio, não na gestão de TI"
+      ],
+      "beforeAfter": {
+        "title": "Transformação com Cloud Solutions",
+        "beforeMetric": "Custos de Infraestrutura",
+        "beforeValue": "Elevados",
+        "beforeDesc": "Servidores locais caros e de difícil manutenção",
+        "afterMetric": "Custos de Infraestrutura",
+        "afterValue": "-60%",
+        "afterDesc": "Infraestrutura elástica, otimizada e de baixo custo",
+        "improvement": "Redução de 60% nos custos de infraestrutura",
+        "sectionTitle": "Resultados Reais: Antes e Depois da Migração para Cloud",
+        "sectionSubtitle": "A diferença entre uma infraestrutura engessada e uma infraestrutura flexível na nuvem."
+      },
+      "faq": {
+        "title": "Perguntas Frequentes sobre Migração para Nuvem",
+        "items": [
+          {
+            "q": "A migração para a nuvem pode causar indisponibilidade dos meus sistemas?",
+            "a": "Não. Planejamos a migração com estratégia de zero downtime. Utilizamos ambientes paralelos e migração gradual para que seus sistemas permaneçam operacionais durante todo o processo. A transição é transparente para os usuários."
+          },
+          {
+            "q": "Qual provedor de nuvem vocês recomendam: AWS, Azure ou Google Cloud?",
+            "a": "Depende do perfil da sua empresa. Trabalhamos com os três provedores e recomendamos a melhor opção baseada no seu workload, orçamento e necessidades de compliance. Muitos clientes usam uma estratégia multi-cloud para maximizar benefícios."
+          },
+          {
+            "q": "Meus dados ficam seguros na nuvem?",
+            "a": "Sim, e na maioria dos casos, mais seguros do que em servidores locais. Os provedores cloud investem bilhões em segurança, com criptografia em repouso e em trânsito, backups automatizados, monitoramento 24/7 e conformidade com normas como ISO 27001 e SOC 2."
+          },
+          {
+            "q": "Como funciona a otimização de custos no cloud?",
+            "a": "Implementamos práticas de FinOps: monitoramento contínuo de gastos, rightsizing de instâncias, uso de reservas e spot instances, e políticas de auto-scaling. Nossos clientes economizam em média 60% em relação à infraestrutura local."
+          }
+        ]
+      },
+      "finalCta": {
+        "title": "Pronto para Modernizar sua Infraestrutura?",
+        "subtitle": "Agende uma avaliação gratuita e descubra o potencial da nuvem para o seu negócio."
+      },
+      "keywords": "cloud solutions, migração para nuvem, aws, azure, google cloud, infraestrutura como serviço, IaaS, cloud computing"
+    },
+    "consultoria": {
+      "title": "Consultoria de TI Estratégica, Aumente Eficiência em 45%",
+      "description": "Alinhe tecnologia aos objetivos do seu negócio. Roadmap de transformação digital, governança de TI e gestão de mudanças. Diagnóstico estratégico gratuito.",
+      "heroTitle1": "Consultoria Estratégica:",
+      "heroTitle2": "Tecnologia que Gera Valor",
+      "heroSubtitle": "Alinhamos sua tecnologia aos objetivos do seu negócio. Criamos um roadmap claro para a transformação digital, otimizando processos e impulsionando resultados.",
+      "ctaPrimary": "Falar com Estrategista",
+      "ctaSecondary": "Conhecer Benefícios",
+      "challengesTitle": "Sua Tecnologia Trabalha a Favor do Seu Negócio?",
+      "challengesSubtitle": "Muitas empresas investem em TI sem uma estratégia clara, resultando em desperdício e baixa performance.",
+      "challenges": [
+        {
+          "title": "Falta de direção estratégica em TI",
+          "description": "Investimentos em tecnologia sem um plano claro e alinhado aos objetivos do negócio."
+        },
+        {
+          "title": "Dificuldade em inovar",
+          "description": "A operação do dia a dia consome todos os recursos, sem espaço para pensar no futuro."
+        },
+        {
+          "title": "Processos ineficientes",
+          "description": "Fluxos de trabalho manuais e sistemas legados que geram gargalos e custos extras."
+        }
+      ],
+      "solutionTitle": "Nossa Metodologia de Consultoria",
+      "solutionSubtitle": "Uma abordagem estruturada para garantir que a tecnologia impulsione seus resultados.",
+      "features": [
+        {
+          "title": "Análise e Diagnóstico",
+          "description": "Mapeamos seus processos e sua infraestrutura para identificar pontos de melhoria."
+        },
+        {
+          "title": "Roadmap de Transformação Digital",
+          "description": "Criamos um plano estratégico detalhado para guiar sua jornada de inovação."
+        },
+        {
+          "title": "Governança de TI",
+          "description": "Implementamos as melhores práticas de governança para garantir segurança e eficiência."
+        },
+        {
+          "title": "Gestão de Mudanças",
+          "description": "Apoiamos sua equipe na adoção de novas tecnologias e processos."
+        }
+      ],
+      "benefitsTitle": "Benefícios de uma Estratégia de TI Sólida",
+      "benefitsSubtitle": "Veja o impacto de ter um parceiro estratégico cuidando da sua tecnologia.",
+      "benefits": [
+        "Aumento de 45% na eficiência operacional",
+        "Alinhamento da tecnologia com os objetivos de negócio",
+        "Roadmap claro para a transformação digital",
+        "Redução de custos com otimização de processos",
+        "Tomada de decisão mais rápida e informada",
+        "Vantagem competitiva através da inovação"
+      ],
+      "beforeAfter": {
+        "title": "Transformação com Consultoria Estratégica",
+        "beforeMetric": "Eficiência Operacional",
+        "beforeValue": "Baixa",
+        "beforeDesc": "Processos desalinhados e falta de visão de futuro",
+        "afterMetric": "Eficiência Operacional",
+        "afterValue": "+45%",
+        "afterDesc": "Estratégia clara, processos otimizados e inovação",
+        "improvement": "Aumento de 45% na eficiência",
+        "sectionTitle": "Resultados Reais: Antes e Depois da Consultoria Estratégica",
+        "sectionSubtitle": "A diferença entre operar sem rumo e ter uma estratégia clara que guia o crescimento."
+      },
+      "faq": {
+        "title": "Perguntas Frequentes sobre Consultoria de TI",
+        "items": [
+          {
+            "q": "Como funciona o diagnóstico estratégico inicial?",
+            "a": "Realizamos um assessment completo da sua infraestrutura, processos e maturidade digital em 5 a 10 dias. Entrevistamos stakeholders, analisamos sistemas existentes e entregamos um relatório com gaps, riscos e oportunidades, junto com um roadmap priorizado por impacto."
+          },
+          {
+            "q": "A consultoria inclui implementação ou é apenas recomendação?",
+            "a": "Nosso serviço vai além da recomendação. Acompanhamos a implementação de ponta a ponta: da definição do roadmap à execução, monitorando KPIs e ajustando o plano conforme os resultados. Também oferecemos gestão de mudanças para garantir adoção pela equipe."
+          },
+          {
+            "q": "Para quais tamanhos de empresa a consultoria é indicada?",
+            "a": "Atendemos empresas de médio e grande porte que buscam alinhar tecnologia à estratégia de negócio. Se sua empresa tem mais de 50 colaboradores e investimentos em TI acima de R$ 20 mil/mês, provavelmente há oportunidades significativas de otimização."
+          },
+          {
+            "q": "Quanto tempo leva para ver resultados da consultoria?",
+            "a": "Os primeiros resultados aparecem em 30 a 60 dias, com quick wins identificados no diagnóstico (como redução de custos com licenças e otimização de processos). Resultados transformacionais, como aumento de 45% na eficiência, são alcançados em 6 a 12 meses."
+          }
+        ]
+      },
+      "finalCta": {
+        "title": "Pronto para Traçar o Futuro da Sua Empresa?",
+        "subtitle": "Agende uma sessão de diagnóstico estratégico gratuita e descubra como a tecnologia pode ser sua maior aliada."
+      },
+      "keywords": "consultoria de ti, estratégia de ti, transformação digital, governança de ti, roadmap, consultoria tecnologia"
+    },
+    "outsourcing": {
+      "title": "Outsourcing de TI, Reduza Custos em até 50% com SLA",
+      "description": "Terceirize sua TI com a MaitAi: equipe certificada, suporte 24/7 e SLA garantido. Economize até R$ 18.000/mês comparado a equipe interna. Proposta gratuita.",
+      "heroTitle1": "Outsourcing de TI:",
+      "heroTitle2": "Terceirização Completa e Eficiente",
+      "heroSubtitle": "Reduza custos operacionais em até 50% terceirizando sua TI com profissionais especializados. Suporte 24/7, SLA garantido e gestão proativa.",
+      "ctaPrimary": "Solicitar Proposta",
+      "ctaSecondary": "Ver Benefícios",
+      "challengesTitle": "Desafios da TI Interna",
+      "challengesSubtitle": "Manter uma equipe interna de TI traz diversos desafios operacionais e financeiros.",
+      "challenges": [
+        {
+          "title": "Custos operacionais elevados",
+          "description": "Manter uma equipe interna de TI completa é caro e complexo"
+        },
+        {
+          "title": "Dificuldade para encontrar talentos",
+          "description": "Mercado aquecido torna difícil recrutar e reter profissionais qualificados"
+        },
+        {
+          "title": "Falta de suporte 24/7",
+          "description": "Problemas de TI não respeitam horário comercial e podem parar a operação"
+        }
+      ],
+      "solutionTitle": "Nossa Solução de Outsourcing",
+      "solutionSubtitle": "Oferecemos terceirização completa de TI com equipes especializadas e processos otimizados.",
+      "features": [
+        {
+          "title": "Suporte Técnico Especializado",
+          "description": "Equipe certificada para resolver problemas de hardware, software e redes rapidamente"
+        },
+        {
+          "title": "Gestão de Infraestrutura",
+          "description": "Monitoramento proativo de servidores, redes e sistemas críticos da empresa"
+        },
+        {
+          "title": "Help Desk Dedicado",
+          "description": "Atendimento personalizado para usuários internos via múltiplos canais"
+        },
+        {
+          "title": "Manutenção Preventiva",
+          "description": "Rotinas programadas para evitar problemas e garantir disponibilidade máxima"
+        }
+      ],
+      "benefitsTitle": "Benefícios do Nosso Outsourcing",
+      "benefitsSubtitle": "Vantagens concretas que você terá ao terceirizar sua TI conosco.",
+      "benefits": [
+        "Redução de até 50% nos custos de TI",
+        "Equipe especializada e certificada",
+        "Suporte técnico 24/7 disponível",
+        "SLA garantido para todos os serviços",
+        "Escalabilidade conforme demanda",
+        "Gestão proativa de infraestrutura",
+        "Backup e disaster recovery incluído",
+        "Relatórios mensais de performance"
+      ],
+      "costComparison": {
+        "title": "Comparação de Custos",
+        "internalTitle": "TI Interna",
+        "internalItems": [
+          "• Salários + encargos: R$ 25.000/mês",
+          "• Infraestrutura e licenças: R$ 8.000/mês",
+          "• Treinamentos e certificações: R$ 3.000/mês",
+          "• Total: R$ 36.000/mês"
+        ],
+        "outsourcingTitle": "Outsourcing MaitAi",
+        "outsourcingItems": [
+          "• Serviço completo: R$ 18.000/mês",
+          "• Suporte 24/7 incluído",
+          "• Atualizações automáticas",
+          "• Total: R$ 18.000/mês"
+        ],
+        "economy": "Economia de R$ 18.000/mês (50% de redução)"
+      },
+      "beforeAfter": {
+        "title": "Transformação com Outsourcing de TI",
+        "beforeMetric": "Custos de TI",
+        "beforeValue": "R$ 50.000/mês",
+        "beforeDesc": "Equipe interna + infraestrutura",
+        "afterMetric": "Custos de TI",
+        "afterValue": "R$ 25.000/mês",
+        "afterDesc": "Outsourcing completo + suporte 24/7",
+        "improvement": "50% redução nos custos de TI",
+        "sectionTitle": "Resultados Reais: Antes e Depois do Outsourcing de TI",
+        "sectionSubtitle": "Veja a transformação real que nosso outsourcing de TI proporciona para empresas como a sua."
+      },
+      "faq": {
+        "title": "Perguntas Frequentes sobre Outsourcing de TI",
+        "items": [
+          {
+            "q": "Qual a diferença entre outsourcing de TI e suporte técnico tradicional?",
+            "a": "No outsourcing, assumimos a gestão completa da sua infraestrutura de TI, servidores, redes, estações de trabalho, segurança e backups, com uma equipe dedicada e SLA garantido. Suporte tradicional costuma ser reativo; nosso modelo é proativo e preventivo."
+          },
+          {
+            "q": "Quanto tempo leva para migrar minha TI para o modelo de outsourcing?",
+            "a": "O processo de transição leva em média 15 a 30 dias, dependendo da complexidade da sua infraestrutura. Realizamos um onboarding gradual para garantir zero impacto na operação durante a migração."
+          },
+          {
+            "q": "Existe contrato mínimo de permanência?",
+            "a": "Trabalhamos com contratos flexíveis a partir de 12 meses. Acreditamos que a qualidade do serviço é o que retém clientes, por isso nossa taxa de retenção é de 98%."
+          },
+          {
+            "q": "Posso escalar a equipe conforme minha demanda crescer?",
+            "a": "Sim. Um dos principais benefícios do outsourcing é a escalabilidade. Você pode aumentar ou reduzir o escopo dos serviços conforme a demanda do negócio, sem os custos fixos de contratação e demissão."
+          }
+        ]
+      },
+      "finalCta": {
+        "title": "Pronto para Reduzir Custos de TI?",
+        "subtitle": "Solicite uma proposta personalizada e descubra quanto você pode economizar terceirizando sua TI com a MaitAi."
+      },
+      "keywords": "outsourcing TI, terceirização TI, suporte técnico, redução custos TI, gestão infraestrutura, terceirização tecnologia"
+    },
+    "recrutamento": {
+      "title": "Recrutamento Tech, Contrate Desenvolvedores em 15 Dias",
+      "description": "Recrutamento especializado em tecnologia: rede exclusiva de talentos, triagem automatizada e garantia de qualidade. 83% mais rápido que processos tradicionais.",
+      "heroTitle1": "Recrutamento Tech:",
+      "heroTitle2": "Encontre os Melhores Talentos",
+      "heroSubtitle": "Conectamos sua empresa aos melhores profissionais de tecnologia do mercado. Processo acelerado, candidatos qualificados e garantia de qualidade.",
+      "ctaPrimary": "Falar com Especialista",
+      "ctaSecondary": "Conhecer Benefícios",
+      "challengesTitle": "Principais Desafios que Resolvemos",
+      "challengesSubtitle": "Identifique se sua empresa enfrenta alguns desses problemas comuns no recrutamento de talentos tech.",
+      "challenges": [
+        {
+          "title": "Processo de contratação muito lento",
+          "description": "Demora meses para encontrar e contratar profissionais qualificados"
+        },
+        {
+          "title": "Dificuldade para encontrar talentos",
+          "description": "Mercado competitivo com poucos profissionais disponíveis"
+        },
+        {
+          "title": "Candidatos não alinhados",
+          "description": "Profissionais que não atendem às necessidades específicas da vaga"
+        }
+      ],
+      "solutionTitle": "Como Resolvemos Esses Problemas",
+      "solutionSubtitle": "Nossa metodologia de recrutamento tech ataca diretamente cada um dos desafios listados acima.",
+      "features": [
+        {
+          "title": "Rede Exclusiva de Talentos",
+          "description": "Acesso a profissionais pré-qualificados e testados em nosso banco de dados"
+        },
+        {
+          "title": "Processo Acelerado",
+          "description": "Triagem inteligente que identifica os melhores candidatos em tempo recorde"
+        },
+        {
+          "title": "Garantia de Qualidade",
+          "description": "Todos os candidatos passam por testes técnicos e avaliações comportamentais"
+        },
+        {
+          "title": "Acompanhamento Contínuo",
+          "description": "Suporte durante todo o processo e monitoramento pós-contratação"
+        }
+      ],
+      "benefitsTitle": "Benefícios e Resultados Concretos",
+      "benefitsSubtitle": "Veja os ganhos mensuráveis que você terá com nosso serviço de recrutamento tech.",
+      "benefits": [
+        "Redução de 83% no tempo de contratação",
+        "Acesso a rede exclusiva de talentos tech",
+        "Garantia de qualidade dos candidatos",
+        "Processo de triagem automatizado",
+        "Acompanhamento pós-contratação",
+        "Relatórios detalhados de performance"
+      ],
+      "beforeAfter": {
+        "title": "Transformação no Recrutamento Tech",
+        "beforeMetric": "Tempo de Contratação",
+        "beforeValue": "90 dias",
+        "beforeDesc": "Processo lento e ineficiente",
+        "afterMetric": "Tempo de Contratação",
+        "afterValue": "15 dias",
+        "afterDesc": "Candidatos qualificados rapidamente",
+        "improvement": "83% redução no tempo de contratação",
+        "sectionTitle": "Resultados Reais: Antes e Depois do Recrutamento Tech",
+        "sectionSubtitle": "Veja a transformação real que nosso recrutamento tech proporciona para empresas como a sua."
+      },
+      "faq": {
+        "title": "Perguntas Frequentes sobre Recrutamento Tech",
+        "items": [
+          {
+            "q": "Qual o prazo médio para a MaitAi apresentar candidatos qualificados?",
+            "a": "Em média, apresentamos os primeiros candidatos em 5 a 7 dias úteis. Nosso banco de talentos pré-qualificados e o processo de triagem automatizada nos permitem reduzir o tempo de contratação de 90 para 15 dias."
+          },
+          {
+            "q": "Como funciona a garantia de qualidade dos candidatos?",
+            "a": "Todos os candidatos passam por um processo rigoroso de avaliação técnica (testes de código, entrevistas técnicas simuladas) e comportamental. Se o profissional não se adaptar nos primeiros 30 dias, realizamos uma nova seleção sem custo adicional."
+          },
+          {
+            "q": "A MaitAi recruta para quais perfis de tecnologia?",
+            "a": "Recrutamos para todas as áreas de tecnologia: desenvolvedores (frontend, backend, full-stack, mobile), DevOps, analistas de dados, engenheiros de IA/ML, profissionais de segurança da informação, gestores de TI e cargos de liderança técnica."
+          },
+          {
+            "q": "Existe acompanhamento pós-contratação?",
+            "a": "Sim. Realizamos acompanhamento durante os primeiros 90 dias para garantir a adaptação do profissional, corrigir eventuais desalinhamentos e assegurar que tanto a empresa quanto o candidato estejam satisfeitos com o match."
+          }
+        ]
+      },
+      "finalCta": {
+        "title": "Encontre os Melhores Talentos Tech",
+        "subtitle": "Agende uma conversa e descubra como podemos acelerar seu processo de contratação e encontrar os profissionais ideais para sua empresa."
+      },
+      "keywords": "recrutamento tech, contratação desenvolvedores, talentos TI, recrutamento especializado, profissionais tecnologia, hunting TI"
+    },
+    "seguranca": {
+      "title": "Segurança da Informação e LGPD, Proteção 360° para Dados",
+      "description": "Cibersegurança completa: monitoramento 24/7, compliance LGPD, backup e treinamento de equipe. Reduza 99% o risco de vazamento de dados. Avaliação gratuita.",
+      "heroTitle1": "Segurança da Informação:",
+      "heroTitle2": "Sua Empresa Protegida",
+      "heroSubtitle": "Proteção completa para seus dados com as melhores práticas de cibersegurança. Garanta a continuidade do seu negócio e a confiança dos seus clientes.",
+      "ctaPrimary": "Falar com Especialista",
+      "ctaSecondary": "Conhecer Benefícios",
+      "challengesTitle": "Seus Dados Estão Realmente Seguros?",
+      "challengesSubtitle": "Ameaças digitais são uma realidade. A falta de proteção adequada pode custar caro.",
+      "challenges": [
+        {
+          "title": "Ameaças cibernéticas constantes",
+          "description": "Ataques de ransomware, phishing e malware que colocam seus dados em risco."
+        },
+        {
+          "title": "Riscos de vazamento de dados",
+          "description": "Dados de clientes e da empresa expostos, gerando multas e perda de reputação."
+        },
+        {
+          "title": "Conformidade com a LGPD",
+          "description": "Dificuldade em adequar os processos e sistemas à Lei Geral de Proteção de Dados."
+        }
+      ],
+      "solutionTitle": "Nossa Abordagem de Segurança 360º",
+      "solutionSubtitle": "Atuamos em todas as frentes para garantir uma proteção completa e proativa.",
+      "features": [
+        {
+          "title": "Monitoramento 24/7",
+          "description": "Nossa equipe monitora seu ambiente em tempo real para detectar e responder a ameaças."
+        },
+        {
+          "title": "Compliance LGPD",
+          "description": "Ajudamos sua empresa a estar em total conformidade com a Lei Geral de Proteção de Dados."
+        },
+        {
+          "title": "Backup e Recuperação",
+          "description": "Sistemas de backup robustos para garantir a recuperação de dados em caso de desastres."
+        },
+        {
+          "title": "Treinamento de Equipe",
+          "description": "Conscientizamos sua equipe sobre as melhores práticas de segurança da informação."
+        }
+      ],
+      "benefitsTitle": "Tranquilidade e Confiança",
+      "benefitsSubtitle": "Os benefícios de ter uma estratégia de segurança da informação robusta.",
+      "benefits": [
+        "Proteção 100% contra ameaças conhecidas",
+        "Conformidade total com a LGPD e outras regulamentações",
+        "Redução de 99% no risco de vazamento de dados",
+        "Monitoramento de segurança 24/7",
+        "Aumento da confiança de clientes e parceiros",
+        "Continuidade do negócio garantida"
+      ],
+      "beforeAfter": {
+        "title": "Transformação com Segurança da Informação",
+        "beforeMetric": "Vulnerabilidades",
+        "beforeValue": "Elevadas",
+        "beforeDesc": "Sistemas expostos a ataques e vazamentos",
+        "afterMetric": "Vulnerabilidades",
+        "afterValue": "Zero",
+        "afterDesc": "Proteção 360º contra ameaças digitais",
+        "improvement": "100% de proteção contra ameaças",
+        "sectionTitle": "Resultados Reais: Antes e Depois da Segurança da Informação",
+        "sectionSubtitle": "A diferença entre estar vulnerável e estar protegido pela MaitAi."
+      },
+      "faq": {
+        "title": "Perguntas Frequentes sobre Segurança da Informação e LGPD",
+        "items": [
+          {
+            "q": "Minha empresa precisa se adequar à LGPD mesmo sendo de pequeno porte?",
+            "a": "Sim. A LGPD se aplica a qualquer empresa que coleta, armazena ou trata dados pessoais, independentemente do porte. As multas podem chegar a 2% do faturamento anual, limitadas a R$ 50 milhões por infração. Oferecemos pacotes adequados para cada tamanho de empresa."
+          },
+          {
+            "q": "Como funciona o monitoramento de segurança 24/7?",
+            "a": "Nosso SOC (Security Operations Center) monitora continuamente sua rede, endpoints e aplicações em busca de comportamentos anômalos. Utilizamos ferramentas de SIEM e EDR para detectar e responder a ameaças em tempo real, antes que causem danos."
+          },
+          {
+            "q": "Com que frequência são realizados testes de vulnerabilidade?",
+            "a": "Realizamos varreduras automatizadas semanais e testes de penetração completos (pentest) trimestralmente. Após cada teste, você recebe um relatório detalhado com as vulnerabilidades encontradas e as correções aplicadas."
+          },
+          {
+            "q": "O que acontece em caso de um incidente de segurança?",
+            "a": "Temos um plano de resposta a incidentes com SLA definido: detecção em minutos, contenção em até 1 hora e recuperação completa em até 4 horas para incidentes críticos. Nosso backup automatizado garante que nenhum dado seja perdido."
+          }
+        ]
+      },
+      "finalCta": {
+        "title": "Proteja Seu Maior Ativo: Seus Dados",
+        "subtitle": "Agende uma análise de vulnerabilidade gratuita e descubra como podemos fortalecer a segurança da sua empresa."
+      },
+      "keywords": "segurança da informação, cibersegurança, LGPD, proteção de dados, backup, monitoramento 24/7, compliance"
+    },
+    "maitaiConvert": {
+      "title": "IA para Atendimento no WhatsApp | MaitAi Convert",
+      "description": "Atendimento inteligente com IA para responder, qualificar leads, agendar reuniões e integrar WhatsApp ao seu funil comercial.",
+      "keywords": "IA para atendimento, automação WhatsApp, chatbot com IA, atendimento inteligente, qualificação de leads, CRM WhatsApp",
+      "heroTitle1": "Seu WhatsApp vendendo",
+      "heroTitle2": "com IA de verdade",
+      "heroSubtitle": "O MaitAi Convert responde em segundos, qualifica contatos, agenda reuniões e entrega leads prontos para o seu time comercial sem depender de atendimento manual o tempo todo.",
+      "ctaPrimary": "Ver o MaitAi Convert em ação",
+      "ctaSecondary": "Ver funcionalidades",
+      "challengesTitle": "Seu atendimento está deixando dinheiro na mesa?",
+      "challengesSubtitle": "O problema não é só responder mensagens. É responder rápido, entender intenção e levar o lead para o próximo passo.",
+      "challenges": [
+        {
+          "title": "Respostas lentas",
+          "description": "Leads chegam quentes, esperam minutos ou horas e acabam falando com o concorrente que respondeu primeiro."
+        },
+        {
+          "title": "Atendimento sem padrão",
+          "description": "Cada pessoa responde de um jeito, perguntas importantes ficam de fora e a qualificação vira tentativa e erro."
+        },
+        {
+          "title": "Funil desconectado",
+          "description": "Conversas ficam presas no WhatsApp e não chegam ao CRM, à agenda ou aos indicadores de venda."
+        }
+      ],
+      "solutionTitle": "Atendimento com IA conectado ao seu processo comercial",
+      "solutionSubtitle": "Não é um chatbot genérico. É um fluxo desenhado para captar contexto, qualificar intenção e acionar o próximo passo certo.",
+      "features": [
+        {
+          "title": "Respostas 24/7 com contexto",
+          "description": "A IA responde dúvidas frequentes, coleta informações importantes e mantém a conversa ativa fora do horário comercial."
+        },
+        {
+          "title": "Qualificação automática de leads",
+          "description": "Perguntas estratégicas identificam perfil, urgência, orçamento e necessidade antes do contato humano."
+        },
+        {
+          "title": "Integração com CRM e agenda",
+          "description": "Leads qualificados podem ser enviados ao Pipedrive, HubSpot, planilhas ou agenda, reduzindo retrabalho."
+        },
+        {
+          "title": "Recuperação de oportunidades",
+          "description": "Fluxos de follow-up reativam contatos parados, carrinhos abandonados e propostas sem resposta."
+        }
+      ],
+      "benefitsTitle": "O que muda na operação",
+      "benefitsSubtitle": "Mais velocidade, mais padrão e mais visibilidade sobre o que acontece antes da venda.",
+      "benefits": [
+        "Tempo de primeira resposta reduzido para segundos.",
+        "Leads organizados por perfil, intenção e prioridade.",
+        "Menos tarefas repetitivas para o time comercial.",
+        "Histórico e dados prontos para CRM, métricas e decisões."
+      ],
+      "roi": {
+        "title": "Quanto custa perder um lead quente?",
+        "description": "Se sua equipe demora para responder ou esquece follow-ups, o prejuízo aparece em oportunidades perdidas. O MaitAi Convert atua justamente nesse intervalo crítico entre interesse e decisão.",
+        "button": "Calcular impacto no meu atendimento"
+      },
+      "beforeAfter": {
+        "sectionTitle": "Antes e depois do MaitAi Convert",
+        "sectionSubtitle": "A transformação principal está na velocidade e na previsibilidade do atendimento.",
+        "title": "Atendimento que acompanha o ritmo do lead",
+        "beforeMetric": "Primeira resposta",
+        "beforeValue": "45 min+",
+        "beforeDesc": "Mensagens acumuladas, leads esfriando e follow-up manual.",
+        "afterMetric": "Primeira resposta",
+        "afterValue": "Segundos",
+        "afterDesc": "IA responde, qualifica e encaminha o próximo passo automaticamente.",
+        "improvement": "Resposta imediata e funil mais organizado"
+      },
+      "faq": {
+        "title": "Perguntas frequentes",
+        "items": [
+          {
+            "q": "O MaitAi Convert substitui meu time de atendimento?",
+            "a": "Não. Ele remove repetição, faz triagem e entrega contexto para o time humano atuar melhor nos casos que exigem negociação, empatia ou decisão."
+          },
+          {
+            "q": "Dá para integrar com meu CRM?",
+            "a": "Sim. Desenhamos integrações com CRMs, planilhas, agenda e APIs conforme o fluxo comercial da sua empresa."
+          },
+          {
+            "q": "A IA responde qualquer coisa sozinha?",
+            "a": "Não. O fluxo é desenhado com limites, regras de encaminhamento e contexto do negócio para evitar respostas fora do escopo."
+          }
+        ]
+      },
+      "finalCta": {
+        "title": "Quer ver seu WhatsApp trabalhando melhor?",
+        "subtitle": "Agende uma demonstração e veja como a IA pode responder, qualificar e encaminhar leads no seu processo real.",
+        "button": "Agendar demonstração"
+      }
+    },
+    "sitesQueConvertem": {
+      "title": "Sites que Convertem | MaitAi",
+      "description": "Criamos sites e landing pages B2B que capturam leads, qualificam contatos e integram WhatsApp, CRM e métricas.",
+      "keywords": "sites que convertem, landing page B2B, criação de sites, site para captar leads, copy para site, SEO técnico, CRM WhatsApp",
+      "hero": {
+        "badge": "Sites B2B orientados a venda",
+        "title": "Sites que não são só bonitos. Eles capturam, qualificam e vendem.",
+        "subtitle": "Criamos sites e landing pages com copy estratégica, SEO técnico, formulários inteligentes e integração direta com WhatsApp, CRM e automações.",
+        "ctaPrimary": "Quero um site que gere leads",
+        "ctaSecondary": "Ver entregas"
+      },
+      "preview": {
+        "searchIntent": "Da visita ao lead qualificado",
+        "items": {
+          "strategy": "Posicionamento e oferta claros para o público que realmente compra.",
+          "copy": "Copy de conversão baseada em dor, promessa, prova e próximo passo.",
+          "tracking": "Eventos, origem do lead e métricas preparados desde o lançamento."
+        },
+        "metrics": {
+          "leads": "potencial de leads",
+          "capture": "captação ativa",
+          "integration": "funil conectado"
+        }
+      },
+      "features": {
+        "title": "O que entregamos",
+        "subtitle": "Um site de conversão precisa unir mensagem, experiência, velocidade e operação comercial.",
+        "items": {
+          "landing": {
+            "title": "Landing page ou site institucional",
+            "description": "Estrutura clara para explicar a oferta, quebrar objeções e conduzir o visitante até a conversão."
+          },
+          "copy": {
+            "title": "Copy e SEO por intenção de busca",
+            "description": "Textos pensados para ranquear, gerar confiança e falar com quem já procura uma solução."
+          },
+          "integrations": {
+            "title": "WhatsApp, CRM e automações",
+            "description": "O lead não fica parado no formulário: ele entra no fluxo certo e chega ao time com contexto."
+          },
+          "analytics": {
+            "title": "Medição de conversão",
+            "description": "Eventos e indicadores para entender origem, volume, qualidade e gargalos de conversão."
+          }
+        }
+      },
+      "process": {
+        "title": "Como funciona",
+        "items": {
+          "diagnosis": {
+            "title": "Diagnóstico do funil",
+            "description": "Entendemos oferta, público, objeções, canais e o que hoje impede o visitante de virar lead."
+          },
+          "prototype": {
+            "title": "Copy, UX e protótipo",
+            "description": "Desenhamos a narrativa, a hierarquia visual e os pontos de conversão antes do desenvolvimento."
+          },
+          "launch": {
+            "title": "Publicação e integração",
+            "description": "Lançamos com SEO técnico, formulário, WhatsApp, CRM e rastreamento prontos para operação."
+          }
+        }
+      },
+      "finalCta": {
+        "title": "Seu site atual está gerando oportunidades ou só visitas?",
+        "subtitle": "Podemos analisar seu funil e propor uma página preparada para conversão real.",
+        "button": "Diagnosticar meu site"
+      }
+    }
+  },
+  "whatsapp": {
+    "close": "Fechar",
+    "ariaLabel": "Fale conosco pelo WhatsApp",
+    "messages": {
+      "default": "Olá! Gostaria de saber mais sobre os serviços da MaitAi.",
+      "contact": "Olá! Gostaria de entrar em contato com a MaitAi.",
+      "analysis": "Olá! Gostaria de agendar uma análise gratuita dos meus processos de TI.",
+      "b2b": "Olá! Gostaria de conversar sobre soluções B2B para minha empresa.",
+      "sitesQueConvertem": "Olá! Gostaria de criar um site que converte e gera leads para minha empresa.",
+      "outsourcing": "Olá! Gostaria de conhecer o serviço de Outsourcing de TI da MaitAi.",
+      "recrutamento": "Olá! Gostaria de saber mais sobre o serviço de Recrutamento Tech da MaitAi.",
+      "consultoria": "Olá! Gostaria de saber mais sobre a Consultoria Estratégica da MaitAi.",
+      "automacao": "Olá! Gostaria de saber mais sobre o serviço de Automação de Processos da MaitAi.",
+      "convert": "Olá! Gostaria de ver o MaitAi Convert em ação e agendar uma demonstração.",
+      "seguranca": "Olá! Gostaria de saber mais sobre o serviço de Segurança da Informação da MaitAi.",
+      "cloud": "Olá! Gostaria de saber mais sobre Cloud Solutions da MaitAi.",
+      "dados": "Olá! Gostaria de saber mais sobre o serviço de Análise de Dados da MaitAi.",
+      "sobre": "Olá! Gostaria de conhecer melhor a MaitAi e seus serviços."
+    },
+    "tooltips": {
+      "default": "Fale com um especialista MaitAi",
+      "home": "Quer saber como IA pode transformar seu negócio?",
+      "b2b": "Quer estruturar uma operação B2B mais eficiente?",
+      "sitesQueConvertem": "Quer um site preparado para gerar leads?",
+      "convert": "Quer ver o MaitAi Convert em ação?",
+      "outsourcing": "Calcule quanto você economiza com outsourcing",
+      "recrutamento": "Encontre seu dev em 2 semanas",
+      "seguranca": "Faça um scan gratuito da sua segurança",
+      "cloud": "Avalie seu potencial de economia na nuvem",
+      "automacao": "Descubra quais processos automatizar",
+      "dados": "Desbloqueie o poder dos seus dados",
+      "consultoria": "Agende um diagnóstico estratégico"
+    }
+  },
+  "components": {
+    "beforeAfterSlider": {
+      "instruction": "Arraste o slider para ver a transformação",
+      "measurableImprovement": "Melhoria mensurável com a MaitAi"
+    }
+  },
+  "layout": {
+    "defaultTitle": "Soluções em IA, Cloud e Recrutamento Tech",
+    "defaultDescription": "Automação com IA, cloud, segurança e recrutamento tech para empresas.",
+    "defaultKeywords": "inteligência artificial, automação, cloud, recrutamento tech"
+  },
+  "common": {
+    "loading": "Carregando..."
+  }
+}
